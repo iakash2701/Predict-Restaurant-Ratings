@@ -1,0 +1,11 @@
+Restaurant Name,City,Locality,Cuisines,Price range,Aggregate rating,Votes,Has Online delivery,Has Table booking,Cuisine Match,City Match,Price Match,Recommendation Score
+Nobu,London,Mayfair,"Japanese, Sushi",4,4.4,311,No,Yes,1.0,0.0,1.0,0.7503971345313529
+Guppy,New Delhi,Lodhi Colony,"Japanese, Sushi",4,4.1,665,No,Yes,1.0,0.0,1.0,0.7452149556566441
+Le Petit Souffle,Makati City,"Century City Mall, Poblacion, Makati City","French, Japanese, Desserts",3,4.8,314,No,Yes,0.5,1.0,0.6666666666666667,0.7367670820983593
+Nobu - One&Only,Cape Town,"One and Only Hotel, V & A Waterfront","Japanese, Asian, Seafood, Sushi",4,4.0,110,No,Yes,1.0,0.0,1.0,0.7319166384042891
+Izakaya Kikufuji,Makati City,"Little Tokyo, Legaspi Village, Makati City",Japanese,3,4.5,591,No,Yes,0.5,1.0,0.6666666666666667,0.730864154682655
+Ooma,Mandaluyong City,"SM Megamall, Ortigas, Mandaluyong City","Japanese, Sushi",4,4.9,365,No,No,1.0,0.0,1.0,0.7144584524956509
+Willoughby & Co.,Cape Town,"Victoria Wharf, V & A Waterfront","Seafood, Japanese, Sushi",4,4.4,466,No,No,1.0,0.0,1.0,0.7000481704271798
+Nagai,Gurgaon,Sector 29,"Japanese, Sushi",4,4.3,56,No,No,1.0,0.0,1.0,0.6849868210967992
+Sushi Masa,Jakarta,Penjaringan,"Sushi, Japanese",3,4.9,605,No,No,1.0,0.0,0.6666666666666667,0.6646806461655907
+Roka,London,"Charlotte Street, Fitzrovia","Japanese, Sushi",3,4.6,436,No,No,1.0,0.0,0.6666666666666667,0.6533566139270487

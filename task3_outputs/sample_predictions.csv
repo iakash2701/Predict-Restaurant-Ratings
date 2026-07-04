@@ -1,0 +1,31 @@
+Restaurant Name,City,Cuisines,Price range,Aggregate rating,Votes,Actual Cuisine Class,Predicted Cuisine Class
+Konomi - Trident Gurgaon,Gurgaon,Japanese,4,3.5,27,Other,Other
+Shakes Cakes 'n' More,Gurgaon,"Bakery, Desserts",1,0.0,1,Bakery,Mithai
+Adyar Ananda Bhavan,New Delhi,"South Indian, North Indian, Street Food, Chinese, Mithai",2,3.5,368,South Indian,North Indian
+Satkar Fast Food,New Delhi,North Indian,1,2.8,20,North Indian,Mithai
+Lord of Grillz,Gurgaon,"Chinese, North Indian, Italian, Continental",2,3.2,30,Chinese,North Indian
+Halal Pizza Fun,New Delhi,"Pizza, Fast Food",1,3.1,7,Pizza,North Indian
+Cake-O-Licious,New Delhi,Bakery,1,3.3,11,Bakery,North Indian
+KFC,Patna,Fast Food,2,3.3,49,Fast Food,North Indian
+The Rolling Joint,New Delhi,Fast Food,1,3.9,783,Fast Food,North Indian
+Terra Mayaa Restaurant and Lounge,Guwahati,"North Indian, Continental, Italian, Chinese",3,3.9,360,North Indian,Continental
+Zaika Biryani,New Delhi,"Mughlai, North Indian",1,0.0,0,Other,Bakery
+True Blue,New Delhi,"North Indian, Chinese",3,3.2,31,North Indian,North Indian
+Malabar Foods,New Delhi,"North Indian, Fast Food",2,2.7,49,North Indian,North Indian
+Mochamania,Gurgaon,Bakery,1,3.7,50,Bakery,Bakery
+Rigo Noodles,New Delhi,"Chinese, Thai",2,3.5,133,Chinese,North Indian
+SS ONN THE GO,New Delhi,Street Food,2,3.6,66,Street Food,North Indian
+The Royal Kitchen,Noida,"North Indian, Chinese",1,0.0,0,North Indian,North Indian
+Bikaner Sweets,New Delhi,Mithai,1,2.8,14,Mithai,Mithai
+Crazy Noodles,Noida,"Chinese, Thai",3,0.0,2,Chinese,North Indian
+Pirates Of Grill,Ludhiana,"North Indian, Mughlai",3,3.9,41,North Indian,Cafe
+Cafe Coffee Day,New Delhi,Cafe,1,2.8,16,Cafe,North Indian
+Waves,New Delhi,"North Indian, Chinese",3,3.5,141,North Indian,Continental
+Mitthu Tikki Wala,New Delhi,"North Indian, Street Food, Chinese",1,3.2,21,North Indian,Fast Food
+Teddy Boy,Pune,"North Indian, Continental, Finger Food",3,3.6,507,North Indian,Continental
+Momo Milk,Bogor,"Cafe, Desserts, Beverages",2,3.7,783,Cafe,Other
+99 North Restaurant,Bhubaneshwar,"North Indian, Chinese",1,3.6,173,North Indian,Cafe
+Creamy Creation,New Delhi,Bakery,1,0.0,0,Bakery,Chinese
+Rhythm Restro-Bar,New Delhi,"Mughlai, Chinese, North Indian",3,3.0,42,Other,North Indian
+AB's - Absolute Barbecues,Hyderabad,"European, Mediterranean, North Indian",3,4.9,5434,Other,Other
+Sumona Restaurant,New Delhi,North Indian,1,0.0,3,North Indian,Street Food

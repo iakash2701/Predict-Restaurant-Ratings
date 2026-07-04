@@ -1,0 +1,4 @@
+Profile,Average Recommendation Score,Average Rating,Average Votes,Cuisine Match Rate,City Match Rate,Price Match Rate,Delivery Match Rate,Booking Match Rate
+North Indian casual dining in New Delhi,0.9478362810438844,4.1,206.9,1.0,1.0,1.0,1.0,
+Japanese premium dining in Makati City,0.711269066948557,4.49,391.9,1.0,0.2,0.6,,0.5
+Desserts and bakery options in Gurgaon,0.9289843605967419,3.7600000000000002,131.7,1.0,1.0,0.9,1.0,

@@ -1,0 +1,1266 @@
+City,Locality,Restaurant_Count,Average_Rating,Average_Cost_for_Two,Median_Price_Range,Total_Votes,Top_Cuisine
+New Delhi,Connaught Place,122,3.6868852459016392,1175.0,3.0,128109,North Indian
+New Delhi,Rajouri Garden,99,3.591919191919192,855.0505050505051,2.0,25692,North Indian
+New Delhi,Shahdara,87,1.4137931034482758,290.8045977011494,1.0,669,North Indian
+New Delhi,Defence Colony,86,3.21046511627907,741.2790697674419,2.0,15598,North Indian
+New Delhi,Pitampura,85,2.8705882352941177,449.4117647058824,1.0,4049,North Indian
+New Delhi,Mayur Vihar Phase 1,84,2.026190476190476,372.6190476190476,1.0,1892,North Indian
+New Delhi,Malviya Nagar,84,3.417857142857143,633.3333333333334,2.0,12088,North Indian
+New Delhi,Rajinder Nagar,81,2.94320987654321,439.75308641975306,1.0,5171,North Indian
+New Delhi,Safdarjung,80,2.80125,580.0,2.0,8837,North Indian
+New Delhi,Satyaniketan,79,3.4822784810126586,537.9746835443038,2.0,16458,Cafe
+Noida,Sector 62,76,1.9552631578947368,447.36842105263156,1.0,2559,North Indian
+New Delhi,Karol Bagh,76,3.0710526315789473,509.86842105263156,1.5,7305,North Indian
+New Delhi,Krishna Nagar,76,1.8710526315789473,359.86842105263156,1.0,1019,North Indian
+Noida,Sector 18,75,3.3706666666666667,858.0,2.0,22122,North Indian
+New Delhi,Hauz Khas,74,2.5067567567567566,497.2972972972973,1.0,5511,North Indian
+New Delhi,Kalkaji,73,2.989041095890411,438.35616438356163,1.0,3648,North Indian
+Gurgaon,DLF Phase 3,69,3.201449275362319,440.57971014492756,1.0,3937,North Indian
+New Delhi,Mahipalpur,69,1.0724637681159421,436.95652173913044,1.0,289,North Indian
+New Delhi,Mukherjee Nagar,68,1.061764705882353,242.64705882352942,1.0,216,North Indian
+New Delhi,Chandni Chowk,67,2.7567164179104475,263.43283582089555,1.0,6680,North Indian
+New Delhi,Shalimar Bagh,67,2.1701492537313434,361.1940298507463,1.0,1698,North Indian
+New Delhi,Greater Kailash (GK) 1,66,3.696969696969697,900.0,2.0,10571,North Indian
+New Delhi,Greater Kailash (GK) 2,66,3.553030303030303,912.8787878787879,2.0,13894,North Indian
+New Delhi,Kamla Nagar,65,3.295384615384615,456.15384615384613,1.0,5412,North Indian
+New Delhi,Delhi University-GTB Nagar,65,2.7384615384615385,484.61538461538464,1.0,19490,North Indian
+New Delhi,Paharganj,64,2.8109375,551.5625,2.0,2866,North Indian
+New Delhi,Vasundhara Enclave,62,0.8370967741935483,263.7096774193548,1.0,329,North Indian
+New Delhi,Jail Road,61,2.5590163934426227,384.42622950819674,1.0,1756,North Indian
+Noida,Sector 72,61,1.2918032786885245,439.344262295082,1.0,402,North Indian
+New Delhi,Palam,60,0.58,280.0,1.0,125,North Indian
+New Delhi,Najafgarh,60,0.04833333333333333,268.3333333333333,1.0,36,North Indian
+New Delhi,Vikaspuri,60,2.8633333333333337,404.1666666666667,1.0,1332,North Indian
+New Delhi,Tilak Nagar,60,1.3716666666666666,285.0,1.0,360,North Indian
+New Delhi,Punjabi Bagh,60,3.393333333333333,707.5,2.0,4670,North Indian
+New Delhi,Uttam Nagar,59,1.723728813559322,272.8813559322034,1.0,296,North Indian
+New Delhi,Laxmi Nagar,58,2.779310344827586,391.37931034482756,1.0,2452,North Indian
+New Delhi,Jangpura,57,1.9140350877192982,407.89473684210526,1.0,2154,North Indian
+New Delhi,Dilshad Garden,57,1.7105263157894737,406.140350877193,1.0,1240,North Indian
+New Delhi,Paschim Vihar,56,3.148214285714286,429.4642857142857,1.0,2735,North Indian
+New Delhi,East of Kailash,56,1.4285714285714286,389.4642857142857,1.0,1159,North Indian
+New Delhi,Kirti Nagar,56,3.0910714285714285,614.2857142857143,2.0,2264,North Indian
+New Delhi,Naraina,54,1.4481481481481482,289.25925925925924,1.0,370,North Indian
+Gurgaon,Sector 56,54,1.6888888888888889,403.14814814814815,1.0,650,North Indian
+Noida,Sector 110,53,2.0490566037735847,543.3962264150944,2.0,1813,North Indian
+Gurgaon,Sector 14,52,2.598076923076923,448.0769230769231,1.0,997,North Indian
+New Delhi,Subhash Nagar,51,1.0686274509803921,255.88235294117646,1.0,210,North Indian
+New Delhi,East Patel Nagar,50,2.648,501.0,1.0,2603,North Indian
+Gurgaon,Palam Vihar,49,0.9836734693877551,395.9183673469388,1.0,205,North Indian
+New Delhi,Preet Vihar,49,1.9183673469387754,437.7551020408163,1.0,1502,North Indian
+New Delhi,Rohini,48,3.3520833333333333,494.7916666666667,1.0,4514,North Indian
+New Delhi,Netaji Subhash Place,48,3.529166666666667,600.0,1.0,7662,North Indian
+New Delhi,IP Extension,47,1.823404255319149,400.0,1.0,1670,North Indian
+New Delhi,New Friends Colony,47,2.2617021276595746,555.3191489361702,2.0,1577,North Indian
+New Delhi,Green Park,46,2.4347826086956523,677.6086956521739,2.0,5345,North Indian
+New Delhi,Janakpuri,46,3.3152173913043477,598.9130434782609,2.0,4011,North Indian
+New Delhi,Chittaranjan Park,46,2.45,441.30434782608694,1.0,2617,North Indian
+Noida,Sector 41,45,2.2444444444444445,497.77777777777777,2.0,1322,North Indian
+New Delhi,Khan Market,44,3.715909090909091,1257.9545454545455,3.0,28465,Cafe
+New Delhi,Daryaganj,43,1.8348837209302327,383.72093023255815,1.0,2579,North Indian
+Noida,Sector 132,43,0.958139534883721,445.3488372093023,1.0,271,North Indian
+New Delhi,Munirka,43,1.5558139534883721,340.69767441860466,1.0,653,Chinese
+New Delhi,Lajpat Nagar 1,42,1.4142857142857141,344.04761904761904,1.0,1022,North Indian
+Gurgaon,Sohna Road,42,3.261904761904762,666.6666666666666,2.0,2464,North Indian
+New Delhi,Anand Vihar,42,2.1095238095238096,384.5238095238095,1.0,1314,Bakery
+Gurgaon,"Cyber Hub, DLF Cyber City",41,3.860975609756098,1321.9512195121952,3.0,36185,North Indian
+Gurgaon,Old Railway Road,41,2.714634146341463,412.1951219512195,1.0,598,North Indian
+New Delhi,South Extension 2,41,2.760975609756098,624.390243902439,2.0,2538,North Indian
+New Delhi,Nangloi,41,0.0,237.8048780487805,1.0,6,North Indian
+New Delhi,Moti Nagar,40,1.8524999999999998,387.5,1.0,597,North Indian
+New Delhi,Janpath,39,3.0230769230769234,961.5384615384615,2.0,9134,North Indian
+New Delhi,Gujranwala Town,39,2.0153846153846153,403.84615384615387,1.0,1021,North Indian
+Noida,Greater Noida,38,1.8631578947368421,468.42105263157896,1.0,603,North Indian
+Gurgaon,Sector 29,38,3.892105263157895,1394.7368421052631,3.0,20881,North Indian
+New Delhi,GTB Nagar,38,1.5921052631578947,440.7894736842105,1.0,2479,North Indian
+New Delhi,R K Puram,38,1.3368421052631578,393.42105263157896,1.0,2782,North Indian
+Gurgaon,Udyog Vihar,37,1.0621621621621622,462.1621621621622,1.0,173,North Indian
+Noida,"The Great India Place, Sector 38",37,2.6459459459459462,743.2432432432432,2.0,6380,North Indian
+New Delhi,Vasant Vihar,36,2.1805555555555554,550.0,1.0,1064,Bakery
+New Delhi,Saket,36,2.8944444444444444,598.6111111111111,1.5,3922,North Indian
+New Delhi,Tagore Garden,36,1.913888888888889,399.1666666666667,1.0,1648,North Indian
+New Delhi,Vivek Vihar,36,1.9805555555555554,359.72222222222223,1.0,966,North Indian
+New Delhi,Ashok Vihar Phase 1,36,1.7166666666666666,390.27777777777777,1.0,984,North Indian
+Noida,Sector 50,35,2.4457142857142857,607.1428571428571,2.0,3827,North Indian
+New Delhi,Sainik Farms,35,0.7857142857142857,315.7142857142857,1.0,120,North Indian
+Gurgaon,Sector 31,35,2.8342857142857145,432.85714285714283,1.0,2271,North Indian
+New Delhi,MG Road,34,0.1735294117647059,348.52941176470586,1.0,27,North Indian
+New Delhi,Geeta Colony,34,1.3588235294117648,322.05882352941177,1.0,309,North Indian
+New Delhi,Mayur Vihar Phase 3,32,1.840625,376.5625,1.0,423,North Indian
+New Delhi,Nehru Place,32,2.496875,625.0,1.0,2721,North Indian
+New Delhi,Alaknanda,32,2.346875,440.625,1.0,1037,North Indian
+New Delhi,Chanakyapuri,32,2.7,740.625,2.0,1623,Chinese
+Noida,"DLF Mall of India, Sector 18,  Noida",31,3.8419354838709676,946.7741935483871,2.0,8277,North Indian
+Faridabad,Sector 15,31,3.429032258064516,485.48387096774195,1.0,2601,Bakery
+Gurgaon,Sector 45,31,1.525806451612903,375.80645161290323,1.0,1021,North Indian
+New Delhi,Lodhi Colony,31,3.1838709677419357,838.7096774193549,2.0,6504,North Indian
+New Delhi,Vijay Nagar,31,3.606451612903226,488.7096774193548,1.0,12271,North Indian
+Noida,"Logix City Centre, Sector 32, Noida",30,1.9133333333333333,498.3333333333333,1.0,289,Desserts
+Gurgaon,Sushant Lok,30,2.9133333333333336,566.6666666666666,2.0,1086,North Indian
+New Delhi,Mayur Vihar Phase 2,29,2.810344827586207,346.55172413793105,1.0,1651,North Indian
+Noida,Sector 15,29,1.596551724137931,375.86206896551727,1.0,691,North Indian
+Noida,Sector 51,28,1.2357142857142858,467.85714285714283,2.0,629,North Indian
+Gurgaon,Golf Course Road,27,3.559259259259259,990.7407407407408,2.0,3443,North Indian
+Gurgaon,DLF Phase 1,27,2.855555555555555,579.6296296296297,2.0,2658,Chinese
+New Delhi,Shakarpur,27,0.7629629629629631,311.1111111111111,1.0,163,North Indian
+New Delhi,"Pacific Mall, Tagore Garden",27,2.7222222222222223,587.0370370370371,2.0,2182,Ice Cream
+Noida,Sector 27,26,2.1846153846153844,342.3076923076923,1.0,584,North Indian
+New Delhi,"V3S Mall, Laxmi Nagar",26,2.819230769230769,630.7692307692307,2.0,2265,North Indian
+New Delhi,Jama Masjid,26,2.465384615384615,319.2307692307692,1.0,7422,Mughlai
+New Delhi,Sarita Vihar,26,1.5,325.0,1.0,183,North Indian
+New Delhi,Shahpur Jat,26,3.715384615384615,776.9230769230769,2.0,2882,Cafe
+New Delhi,Majnu ka Tila,25,0.496,416.0,1.0,45,Tibetan
+Gurgaon,"Unitech Infospace, Sector 21, Gurgaon",25,2.832,502.0,2.0,973,Cafe
+New Delhi,"Select Citywalk Mall, Saket",25,3.764,904.0,2.0,9054,Cafe
+New Delhi,Yusuf Sarai,25,1.9680000000000002,372.0,1.0,931,North Indian
+Noida,Sector 37,25,2.9960000000000004,440.0,1.0,2778,Fast Food
+New Delhi,Model Town 2,25,3.2560000000000002,498.0,1.0,1717,North Indian
+Gurgaon,MG Road,24,3.1750000000000003,883.3333333333334,2.0,2301,North Indian
+Gurgaon,"MGF Metropolitan Mall, MG Road",24,3.2416666666666667,835.4166666666666,2.0,3653,North Indian
+New Delhi,Hauz Khas Village,24,3.845833333333333,1402.0833333333333,3.0,32573,Continental
+Noida,Sector 44,23,1.7695652173913046,445.6521739130435,2.0,672,North Indian
+New Delhi,Vasant Kunj,23,3.526086956521739,891.304347826087,2.0,4003,Chinese
+New Delhi,Karkardooma,23,3.4826086956521736,717.3913043478261,2.0,3233,North Indian
+New Delhi,Qutab Institutional Area,23,0.3782608695652174,310.8695652173913,1.0,36,North Indian
+New Delhi,"Moments Mall, Kirti Nagar",23,3.2347826086956526,567.3913043478261,2.0,1477,North Indian
+New Delhi,Lajpat Nagar 2,22,3.1045454545454545,584.0909090909091,2.0,1527,North Indian
+New Delhi,Kailash Colony,22,2.0681818181818183,604.5454545454545,1.5,3790,North Indian
+Noida,Sector 12,22,1.3272727272727272,345.45454545454544,1.0,1356,North Indian
+Gurgaon,DLF Phase 4,21,3.804761904761905,750.0,2.0,3414,North Indian
+Gurgaon,Sector 17,21,0.1619047619047619,352.3809523809524,1.0,266,North Indian
+New Delhi,"Epicuria Food Mall, Nehru Place",21,3.338095238095238,969.047619047619,2.0,7449,North Indian
+New Delhi,Jasola,21,3.0,607.1428571428571,2.0,896,North Indian
+New Delhi,"Dilli Haat, INA",20,3.225,492.5,1.0,1106,Chinese
+Valdosta,Valdosta,20,3.715,29.25,2.0,4200,Mexican
+Athens,Athens,20,4.2,19.0,1.0,12750,American
+New Delhi,Mehrauli,20,0.585,350.0,1.0,38,North Indian
+New Delhi,Pandav Nagar,20,0.29,320.0,1.0,16,North Indian
+Gurgaon,Sector 39,20,0.3,395.0,1.0,17,Chinese
+Dubuque,Dubuque,20,3.535,23.75,2.0,2021,American
+Faridabad,Sector 37,20,1.5150000000000001,362.5,1.0,268,North Indian
+Columbus,Columbus,19,4.010526315789474,26.05263157894737,2.0,5152,American
+New Delhi,Lodhi Road,19,2.4210526315789473,628.9473684210526,1.0,3316,North Indian
+Noida,Sector 53,19,1.3894736842105262,428.94736842105266,1.0,682,North Indian
+Albany,Albany,19,3.5631578947368423,20.263157894736842,1.0,1656,American
+Noida,"Supertech Shopprix Mall, Sector 61",19,2.5157894736842104,713.1578947368421,2.0,1396,North Indian
+Faridabad,Suraj Kund,19,1.5421052631578949,389.4736842105263,1.0,116,North Indian
+Gurgaon,Ardee City,19,0.47368421052631576,434.2105263157895,1.0,77,North Indian
+Boise,Boise,18,4.266666666666667,26.666666666666668,2.0,9525,American
+New Delhi,"Community Centre, New Friends Colony",18,2.927777777777778,666.6666666666666,1.5,1517,North Indian
+Sioux City,Sioux City,18,3.783333333333333,20.833333333333332,1.5,2998,American
+Savannah,Savannah,18,4.188888888888889,33.333333333333336,2.0,14185,American
+Gurgaon,"Sushant Shopping Arcade, Sushant Lok, Gurgaon",18,3.1944444444444446,555.5555555555555,2.0,598,North Indian
+Noida,Sector 93,18,2.0833333333333335,413.8888888888889,1.0,564,North Indian
+Allahabad,Civil Lines,18,3.3944444444444444,508.3333333333333,3.0,1200,North Indian
+Gurgaon,"Vyapar Kendra, Sushant Lok",17,2.9529411764705884,376.47058823529414,1.0,1498,North Indian
+Gurgaon,"Supermart 1, DLF Phase 4",17,3.7529411764705882,700.0,2.0,3427,North Indian
+New Delhi,Prashant Vihar,17,1.6235294117647059,447.05882352941177,1.0,127,Chinese
+Ghaziabad,"Shipra Mall, Indirapuram",17,3.0294117647058822,729.4117647058823,2.0,1938,North Indian
+Faridabad,Sector 16,17,1.6058823529411765,379.4117647058824,1.0,156,North Indian
+Gurgaon,"DLF Galleria, DLF Phase 4",17,3.5823529411764703,767.6470588235294,2.0,3208,Bakery
+Noida,"Spice World Mall, Sector 25",16,1.90625,662.5,2.0,1969,North Indian
+New Delhi,Barakhamba Road,16,2.40625,440.625,1.0,1786,North Indian
+Pocatello,Pocatello,16,3.45625,21.875,2.0,2270,American
+New Delhi,"Basant Lok Market, Vasant Vihar",15,3.2199999999999998,900.0,2.0,1875,Chinese
+New Delhi,Civil Lines,15,1.76,483.3333333333333,1.0,771,Chinese
+Gurgaon,"DLF Mega Mall, DLF Phase 1",15,2.8066666666666666,696.6666666666666,2.0,1036,American
+Gurgaon,"DLF South Point Mall, Golf Course Road",15,3.7066666666666666,1120.0,3.0,2920,Bakery
+Augusta,Augusta,15,4.14,29.0,2.0,6406,American
+New Delhi,Lawrence Road,15,1.9866666666666668,386.6666666666667,1.0,903,North Indian
+Davenport,Davenport,15,3.546666666666667,25.333333333333332,2.0,2310,American
+Wellington City,Te Aro,15,4.3,69.66666666666667,3.0,2184,Cafe
+New Delhi,Mayapuri Phase 2,15,2.5,366.6666666666667,1.0,179,North Indian
+New Delhi,SDA,15,2.7933333333333334,523.3333333333334,2.0,609,Bakery
+New Delhi,"Worldmark 1, Aerocity",14,1.1500000000000001,582.1428571428571,2.0,93,Chinese
+New Delhi,Zakir Nagar,14,0.0,339.2857142857143,1.0,4,Mughlai
+New Delhi,Ashok Vihar Phase 2,14,3.3785714285714286,767.8571428571429,2.0,2343,North Indian
+Noida,"Gardens Galleria, Sector 38 Noida",14,1.8857142857142857,867.8571428571429,2.0,1483,Cafe
+Faridabad,Sector 21,14,0.8357142857142856,307.14285714285717,1.0,54,North Indian
+New Delhi,Sarojini Nagar,13,1.5307692307692307,292.3076923076923,1.0,475,Mughlai
+Noida,Sector 34,13,1.8615384615384616,500.0,1.0,192,North Indian
+Noida,Sector 38,13,1.9769230769230768,476.9230769230769,1.0,471,Fast Food
+Noida,"Jaipuria Plaza, Sector 26, Noida",13,2.9692307692307693,457.6923076923077,1.0,1502,Chinese
+New Delhi,PVR Anupam Complex,13,3.430769230769231,769.2307692307693,2.0,2412,Fast Food
+Waterloo,Cedar Falls,13,3.646153846153846,21.53846153846154,2.0,1436,American
+New Delhi,Adchini,13,3.2923076923076926,823.0769230769231,2.0,1560,South Indian
+Gurgaon,"Qutab Plaza, DLF Phase 1",13,3.1076923076923078,496.15384615384613,2.0,545,Bakery
+New Delhi,"Living Style Mall, Jasola",13,2.9846153846153842,553.8461538461538,2.0,817,North Indian
+New Delhi,"DLF Promenade Mall, Vasant Kunj",13,3.7615384615384615,573.0769230769231,2.0,1946,Desserts
+New Delhi,South Extension 1,13,2.169230769230769,507.6923076923077,2.0,989,Fast Food
+Noida,Sector 58,13,1.1538461538461537,338.46153846153845,1.0,76,North Indian
+Pensacola,Pensacola,12,4.2,28.75,2.0,10585,Italian
+New Delhi,"Ambience Mall, Vasant Kunj",12,3.4250000000000003,983.3333333333334,2.0,2460,Cafe
+New Delhi,Chawri Bazar,12,3.8000000000000003,162.5,1.0,1410,Street Food
+Faridabad,"Crown Interiorz Mall, Sector 35, Faridabad",12,2.5666666666666664,733.3333333333334,2.0,1603,North Indian
+Gurgaon,Sector 23,12,2.1750000000000003,612.5,2.0,332,Chinese
+Lucknow,Gomti Nagar,12,4.116666666666666,795.8333333333334,3.0,3910,Cafe
+Noida,Sector 63,12,0.43333333333333335,375.0,1.0,18,North Indian
+New Delhi,"DLF Place Mall, Saket",12,3.6999999999999997,937.5,2.0,5920,Fast Food
+Noida,Sector 16,11,2.190909090909091,550.0,2.0,1975,North Indian
+Faridabad,Sector 43,11,1.0727272727272728,359.09090909090907,1.0,29,North Indian
+Gurgaon,Sector 15,11,3.0090909090909093,490.90909090909093,1.0,127,Bakery
+Faridabad,Sector 86,11,3.1727272727272724,509.09090909090907,2.0,214,North Indian
+New Delhi,Ashok Vihar Phase 3,11,3.3909090909090907,500.0,2.0,485,North Indian
+Macon,Macon,10,4.3100000000000005,32.5,2.0,2972,American
+Noida,Sector 48,10,2.29,460.0,1.5,116,North Indian
+New Delhi,Nizamuddin,10,2.56,455.0,1.0,995,Mughlai
+New Delhi,Pandara Road Market,10,3.8600000000000003,1110.0,3.0,7978,North Indian
+Gurgaon,DLF Phase 2,10,0.38,370.0,1.0,300,North Indian
+New Delhi,JNU,10,2.5100000000000002,325.0,1.0,610,North Indian
+Faridabad,Sector 17,10,2.63,490.0,2.0,323,North Indian
+Gurgaon,"Central Plaza Mall, Golf Course Road",10,3.5,760.0,2.0,1214,North Indian
+Gurgaon,Sector 7,10,3.2399999999999998,410.0,1.0,431,North Indian
+New Delhi,Model Town 3,10,3.0100000000000002,465.0,1.0,571,North Indian
+Noida,Sector 45,9,1.4,383.3333333333333,1.0,147,North Indian
+New Delhi,Bhikaji Cama Place,9,2.7555555555555555,594.4444444444445,1.0,339,North Indian
+Gurgaon,Sector 22,9,0.3333333333333333,322.22222222222223,1.0,8,Bakery
+Bhubaneshwar,Patia,9,3.888888888888889,538.8888888888889,1.0,1971,North Indian
+Macon,Warner Robins,9,3.922222222222222,21.666666666666668,2.0,2154,Japanese
+New Delhi,Lado Sarai,9,0.7333333333333333,666.6666666666666,1.0,233,Fast Food
+Faridabad,Sector 7,9,2.6222222222222222,316.6666666666667,1.0,82,North Indian
+Faridabad,Sector 31,9,1.011111111111111,372.22222222222223,1.0,25,North Indian
+Noida,Sector 2,9,1.0,511.1111111111111,1.0,335,North Indian
+New Delhi,"The Imperial, Janpath",9,3.5999999999999996,3933.3333333333335,4.0,843,European
+Noida,Sector 22,9,0.9444444444444444,355.55555555555554,1.0,35,North Indian
+Edinburgh,Old Town,9,3.933333333333333,33.888888888888886,2.0,864,Indian
+New Delhi,"Vasant Square Mall, Vasant Kunj",9,3.322222222222222,661.1111111111111,2.0,1940,North Indian
+Faridabad,Badarpur Border,9,1.911111111111111,227.77777777777777,1.0,54,North Indian
+Cedar Rapids/Iowa City,Iowa City,9,4.188888888888889,26.666666666666668,2.0,3627,American
+New Delhi,"Palate of Delhi, Chanakyapuri",9,0.7111111111111111,566.6666666666666,2.0,19,Burger
+New Delhi,Okhla Phase 1,8,0.4125,312.5,1.0,27,North Indian
+New Delhi,Narela,8,0.0,381.25,1.0,0,Chinese
+Puducherry,White Town,8,3.625,831.25,3.0,2864,Cafe
+New Delhi,Rajendra Place,8,1.7875,675.0,2.0,2879,Fast Food
+Noida,"Ganga Shopping Complex, Sector 29",8,2.8125,737.5,2.0,750,North Indian
+New Delhi,"Ansal Plaza Mall, Khel Gaon Marg",8,3.75,1450.0,3.0,875,Continental
+Noida,Sector 11,8,1.9625,568.75,2.0,424,North Indian
+New Delhi,"The India Mall, New Friends Colony",8,2.6,587.5,2.0,487,Chinese
+New Delhi,"The Lalit New Delhi, Barakhamba Road",8,3.5375,3637.5,4.0,1666,Continental
+Noida,Sector 125,8,2.175,393.75,1.0,298,Cafe
+Faridabad,Sector 10,8,1.8625,481.25,1.5,65,North Indian
+Gurgaon,"One Horizon Center, Golf Course Road",8,3.5625,1143.75,2.5,361,Burger
+Gurgaon,"Cross Point Mall, DLF Phase 4",8,3.9125,1387.5,3.0,1841,Continental
+Dalton,Dalton,8,4.0375,17.5,1.0,1034,American
+Noida,Sector 31,8,1.8875000000000002,343.75,1.0,111,North Indian
+Vadodara,Vadiwadi,8,4.075,762.5,2.5,1598,North Indian
+Agra,Tajganj,8,4.05,737.5,2.5,945,North Indian
+Cedar Rapids/Iowa City,Cedar Rapids,8,4.125,25.0,2.0,2265,American
+Indore,Vijay Nagar,8,3.925,750.0,2.0,1518,Cafe
+Vadodara,Alkapuri,8,4.1,887.5,2.5,1593,Cafe
+Gurgaon,South City 2,8,1.0875,412.5,1.5,50,North Indian
+New Delhi,Patparganj,8,3.1875,518.75,1.0,256,North Indian
+Nashik,College Road,8,3.45,531.25,3.0,872,North Indian
+New Delhi,"Star City Mall, Mayur Vihar Phase 1",7,2.9857142857142853,885.7142857142857,2.0,560,North Indian
+Coimbatore,Race Course,7,4.057142857142857,935.7142857142857,3.0,1276,North Indian
+New Delhi,"The Claridges, Aurangzeb Road",7,3.7142857142857144,3500.0,4.0,1733,Bakery
+Noida,Sector 29,7,2.4,364.2857142857143,1.0,270,North Indian
+Noida,Sector 10,7,1.4000000000000001,292.85714285714283,1.0,97,North Indian
+New Delhi,"DLF South Square, Sarojini Nagar",7,2.557142857142857,571.4285714285714,2.0,542,North Indian
+Gurgaon,"Vyapar Kendra, Palam Vihar",7,2.4285714285714284,278.57142857142856,1.0,63,Chinese
+New Delhi,"The Taj Mahal Hotel, Mansingh Road",7,3.7857142857142856,4671.428571428572,4.0,1976,Cafe
+Rest of Hawaii,Waikiki,7,4.314285714285715,35.714285714285715,2.0,5164,American
+Mysore,Vijay Nagar,7,3.6142857142857143,892.8571428571429,2.0,1251,Continental
+Gurgaon,Sector 21,7,1.8142857142857143,457.14285714285717,1.0,98,Pizza
+Noida,"MSX Mall, Greater Noida",7,2.6,414.2857142857143,1.0,129,Chinese
+Gurgaon,"DT City Centre Mall, MG Road",7,3.042857142857143,814.2857142857143,2.0,1215,Cafe
+Colombo,"Kollupitiya, Colombo 03",7,3.914285714285714,2414.285714285714,3.0,1075,American
+Noida,Sector 59,7,1.6285714285714286,407.14285714285717,1.0,48,North Indian
+Hyderabad,Jubilee Hills,7,4.385714285714285,1285.7142857142858,3.0,11000,North Indian
+Amritsar,Town Hall,7,3.7714285714285714,442.85714285714283,2.0,1928,North Indian
+Aurangabad,CIDCO,7,3.3285714285714287,700.0,2.0,415,North Indian
+Noida,Sector 71,7,0.8571428571428571,307.14285714285717,1.0,18,North Indian
+New Delhi,Sunder Nagar,7,3.1714285714285713,1292.857142857143,3.0,967,North Indian
+New Delhi,Chander Nagar,7,3.085714285714286,350.0,1.0,80,North Indian
+Mangalore,Balmatta,7,3.7142857142857144,700.0,2.0,1696,Chinese
+Gurgaon,"Global Foyer Mall, Golf Course Road",7,3.642857142857143,1192.857142857143,3.0,2637,Mughlai
+Waterloo,Waterloo,7,3.6571428571428575,20.714285714285715,2.0,647,American
+Gurgaon,"Huda City Centre Metro Station, Sector 29, Gurgaon",7,3.557142857142857,592.8571428571429,2.0,1688,Fast Food
+New Delhi,"Sangam Courtyard, RK Puram",7,3.871428571428571,1742.857142857143,3.0,1871,Asian
+New Delhi,Okhla Phase 2,6,2.1166666666666667,466.6666666666667,2.0,62,North Indian
+New Delhi,"Hotel The Royal Plaza, Janpath",6,3.4166666666666665,2750.0,4.0,475,Continental
+Noida,Sector 47,6,1.0666666666666667,333.3333333333333,1.0,33,Bakery
+Bras�_lia,Asa Sul,6,2.966666666666667,100.0,3.0,48,Japanese
+Orlando,Winter Park,6,4.283333333333334,32.5,2.5,6365,American
+New Delhi,"Hyatt Regency, Bhikaji Cama Place",6,3.8000000000000003,3333.3333333333335,4.0,1513,Bakery
+New Delhi,"ITC Maurya, Chanakyapuri",6,3.733333333333333,3533.3333333333335,4.0,3121,Asian
+New Delhi,India Gate,6,1.6833333333333333,391.6666666666667,1.0,295,South Indian
+Noida,Sector 28,6,3.1166666666666667,316.6666666666667,1.0,235,North Indian
+New Delhi,"Le Meridien, Janpath",6,3.6666666666666665,3500.0,4.0,725,Continental
+Faridabad,Charmwood Village,6,1.4666666666666668,308.3333333333333,1.0,23,North Indian
+Des Moines,Downtown,6,4.2,30.0,2.5,3511,American
+Gainesville,Gainesville,6,4.333333333333333,20.0,2.0,2094,American
+Ranchi,Lalpur,6,3.4499999999999997,566.6666666666666,1.5,341,North Indian
+New Delhi,"The Ashok, Chanakyapuri",6,3.5333333333333337,2350.0,4.0,902,North Indian
+Jaipur,C Scheme,6,4.233333333333333,1141.6666666666667,3.0,4171,Cafe
+Gurgaon,"MGF Metropolis Mall, MG Road",6,3.1999999999999997,550.0,2.0,290,Cafe
+Noida,Sector 25,6,2.0166666666666666,441.6666666666667,1.5,216,North Indian
+New Delhi,Wazirpur,6,2.033333333333333,250.0,1.0,86,North Indian
+Gurgaon,"Shopping Mall, DLF Phase 1",6,3.3666666666666667,391.6666666666667,1.0,571,Mithai
+New Delhi,"Radisson Blu Plaza Delhi, Mahipalpur",6,3.9499999999999997,2250.0,4.0,1225,North Indian
+Bangalore,Indiranagar,6,4.316666666666666,1433.3333333333333,3.0,19834,Asian
+Noida,Sector 65,6,1.0,425.0,1.0,23,North Indian
+New Delhi,"District Centre, Janakpuri",6,2.9499999999999997,733.3333333333334,2.0,471,North Indian
+New Delhi,"MGM Club, Daryaganj",6,0.5333333333333333,1533.3333333333333,3.5,23,Finger Food
+Noida,"Ansal Plaza Mall, Greater Noida",5,2.52,590.0,2.0,119,Cafe
+New Delhi,"Aggarwal City Plaza, Rohini",5,3.04,620.0,2.0,594,North Indian
+Ahmedabad,Bodakdev,5,4.34,700.0,3.0,2774,Pizza
+New Delhi,"DLF City Centre Mall, Shalimar Bagh",5,2.58,430.0,1.0,170,Fast Food
+New Delhi,"D Mall, Netaji Subhash Place",5,3.4799999999999995,690.0,2.0,948,North Indian
+Ludhiana,"Main Market, Sarabha Nagar",5,4.08,1000.0,3.0,966,Cafe
+New Delhi,"Shangri La's - Eros hotel, Janpath",5,3.88,3860.0,4.0,626,Chinese
+Noida,Sector 33,5,1.92,350.0,1.0,48,American
+Nagpur,Bajaj Nagar,5,3.8599999999999994,410.0,2.0,317,North Indian
+Coimbatore,Peelamedu,5,3.9200000000000004,660.0,2.0,1106,Cafe
+Gurgaon,"DT Mega Mall, DLF Phase 1",5,3.3600000000000003,710.0,2.0,222,North Indian
+New Delhi,"Spark Mall, Kamla Nagar",5,3.3200000000000003,530.0,2.0,286,Cafe
+Noida,Sector 56,5,1.7,330.0,1.0,155,North Indian
+New Delhi,"JMD Kohinoor Mall, Greater Kailash",5,3.38,620.0,1.0,883,Beverages
+Pensacola,Pensacola Beach,5,4.0600000000000005,37.0,3.0,4107,Caribbean
+New Delhi,"Jaypee Vasant Continental, Vasant Vihar",5,3.4,2300.0,4.0,346,North Indian
+Gurgaon,DLF Cyber City,5,3.46,1120.0,3.0,1241,Cafe
+New Delhi,"Cross River Mall, Karkardooma",5,3.3200000000000003,730.0,2.0,636,North Indian
+Chandigarh,"Elante Mall, Chandigarh Industrial Area",5,4.12,1440.0,3.0,3396,American
+New Delhi,Moti Bagh,5,3.18,530.0,2.0,202,North Indian
+Guwahati,Uzan Bazaar,5,4.02,510.0,2.0,822,Cafe
+New Delhi,"Eros Hotel, Nehru Place",5,3.72,2990.0,4.0,352,Bakery
+Amritsar,Ranjit Avenue,5,3.56,600.0,2.0,492,North Indian
+New Delhi,Greater Kailash (GK) 3,5,3.4200000000000004,910.0,2.0,376,North Indian
+New Delhi,"MGF Metropolitan Mall, Saket",5,3.6399999999999997,1620.0,4.0,1945,North Indian
+Puducherry,MG Road,5,3.8600000000000003,580.0,3.0,2018,Bakery
+Noida,"Tulip Mall, Sector 48, Noida",5,0.52,490.0,2.0,39,Fast Food
+Gainesville,Dahlonega,5,4.0200000000000005,22.0,2.0,868,American
+Ghaziabad,Indirapuram,5,2.66,290.0,1.0,234,North Indian
+Davenport,Bettendorf,5,4.220000000000001,25.0,2.0,712,American
+Faridabad,Sector 9,5,0.62,410.0,1.0,15,Bakery
+New Delhi,"Unity One Mall, Janakpuri",5,3.2600000000000002,470.0,1.0,239,American
+Gurgaon,"Unitech Cyber Park, Sector 39, Gurgaon",5,2.06,570.0,2.0,663,Cafe
+Noida,Sector 52,5,1.22,350.0,1.0,80,North Indian
+Faridabad,Sector 12,5,1.2,550.0,1.0,35,North Indian
+Chandigarh,Sector 35,5,3.96,670.0,2.0,2114,Bakery
+Bhopal,Maharana Pratap Nagar,5,3.84,460.0,2.0,652,Fast Food
+Bhopal,Arera Colony,5,3.94,450.0,2.0,890,Cafe
+Tampa Bay,Hyde Park,5,4.26,46.0,3.0,6005,American
+New Delhi,"The Leela Palace, Chanakyapuri",5,3.78,4000.0,4.0,709,Cafe
+Dehradun,Rajpur,5,4.18,880.0,3.0,502,Cafe
+Noida,Sector 3,5,1.94,320.0,1.0,159,North Indian
+Rest of Hawaii,Lahaina,5,4.36,25.0,2.0,3912,Asian
+Noida,Sector 61,5,1.3,400.0,1.0,39,North Indian
+Kolkata,Park Street Area,4,4.225,1137.5,3.0,19079,Continental
+Edinburgh,New Town,4,4.025,40.0,3.0,282,American
+Guwahati,Zoo Tiniali,4,4.225,750.0,2.0,954,Continental
+Pune,Koregaon Park,4,4.25,1262.5,2.5,2889,Cafe
+Nashik,Satpur,4,3.425,575.0,2.5,353,Italian
+Aurangabad,Nirala Bazar,4,3.425,500.0,2.0,214,Maharashtrian
+New Delhi,Mandi House,4,1.625,325.0,1.0,60,Chinese
+Kanpur,Mall Road,4,3.925,500.0,2.0,376,Bakery
+Surat,Piplod,4,4.05,950.0,3.0,669,Cafe
+Noida,"Centre Stage Mall, Sector 18",4,3.1,1575.0,3.5,1247,American
+Noida,Brahmaputra Shopping Complex,4,3.525,300.0,1.0,1075,North Indian
+Surat,Vesu,4,3.6,862.5,3.0,287,Ice Cream
+Edinburgh,Leith,4,4.55,50.0,3.0,897,British
+Guwahati,Christian Basti,4,4.275,1275.0,3.0,765,Chinese
+New Delhi,"Crescent Square Mall, Rohini",4,3.15,937.5,2.5,494,North Indian
+New Delhi,Panchsheel Park,4,3.525,637.5,2.0,231,Bakery
+��stanbul,Karak�_y,4,4.4,61.25,2.5,3724,Burger
+New Delhi,West Patel Nagar,4,3.675,425.0,1.0,876,American
+Gurgaon,Sikandarpur,4,0.0,300.0,1.0,0,Bakery
+Kolkata,Ballygunge,4,4.325,1100.0,3.0,4232,Bengali
+Faridabad,"Crown Plaza Mall, Sector 15, Faridabad",4,2.925,600.0,1.5,105,Fast Food
+Manchester,Northern Quarter,4,4.275,41.25,3.0,428,British
+Gainesville,Helen,4,3.475,21.25,1.5,519,German
+Faridabad,Sector 46,4,2.3,462.5,1.5,156,Bakery
+Goa,Panaji,4,4.475,1000.0,3.5,2109,Cafe
+Noida,"Jaypee Greens Golf & Spa Resort, Surajpur",4,3.25,1850.0,3.5,142,Bakery
+Faridabad,Sector 28,4,1.375,362.5,1.0,20,Cafe
+Faridabad,Sector 35,4,0.0,287.5,1.0,1,Fast Food
+Gurgaon,"MGF Mega City Mall, MG Road",4,3.65,1400.0,3.0,4979,Cafe
+New Delhi,"The Taj Palace Hotel, Chanakyapuri",4,3.8,3875.0,4.0,287,Asian
+Tampa Bay,Downtown St Petersburg,4,4.225,25.0,2.0,4556,American
+Faridabad,NIT,4,0.0,425.0,1.5,0,North Indian
+New Delhi,"The Suryaa New Delhi, New Friends Colony",4,3.425,2700.0,4.0,246,Finger Food
+Noida,Sector 19,4,1.6,437.5,1.5,184,North Indian
+New Delhi,The Leela Ambience Convention Hotel,4,3.775,3087.5,4.0,460,North Indian
+New Delhi,Delhi Cantt.,4,0.0,325.0,1.0,3,Bakery
+Rest of Hawaii,Kihei,4,4.35,30.0,3.0,2474,American
+Faridabad,Sector 11,4,2.95,562.5,1.5,89,North Indian
+Bras�_lia,Asa Norte,4,3.575,47.5,2.0,37,Bakery
+Bhubaneshwar,Chandrasekharpur,4,4.25,700.0,2.0,691,Cafe
+Colombo,"Cinnamon Gardens, Colombo 07",4,3.825,2375.0,3.0,563,Cafe
+New Delhi,ITO,4,3.25,350.0,1.0,178,North Indian
+Gurgaon,"Ansal Plaza Mall, Palam Vihar",4,2.25,187.5,1.0,21,Bakery
+Augusta,Evans,4,4.075,23.75,2.0,1203,Burger
+New Delhi,INA,4,2.4,450.0,1.5,143,Bakery
+Noida,Sector 49,4,2.425,412.5,1.0,148,North Indian
+Gurgaon,DLF Phase 5,4,3.675,400.0,1.0,214,American
+Patna,Golambar,4,3.425,525.0,2.0,224,Fast Food
+Patna,Fraser Road Area,4,3.475,1050.0,3.0,358,North Indian
+Orlando,I-Drive/Universal,4,4.475,58.75,3.5,5413,Brazilian
+Gurgaon,"Park Plaza, Sushant Lok",4,3.5,2350.0,4.0,562,Continental
+New Delhi,"Aditya Mega Mall, Karkardooma",4,3.275,775.0,2.0,434,North Indian
+New Delhi,Aerocity,4,1.6,712.5,2.0,61,Cafe
+Amritsar,INA Colony,3,3.5,416.6666666666667,1.0,269,North Indian
+Amritsar,White Avenue,3,3.7999999999999994,550.0,2.0,428,North Indian
+New Delhi,Asaf Ali Road,3,2.033333333333333,366.6666666666667,1.0,18,Beverages
+Abu Dhabi,Najda,3,4.1000000000000005,83.33333333333333,3.0,1085,Indian
+Agra,Agra Cantt,3,3.6666666666666665,683.3333333333334,2.0,305,North Indian
+Wellington City,Wellington Central,3,4.033333333333333,90.0,4.0,501,European
+New Delhi,"Aggarwal City Mall, Pitampura",3,3.033333333333333,900.0,3.0,126,North Indian
+New Delhi,"City Square Mall, Rajouri Garden",3,3.1666666666666665,1583.3333333333333,3.0,1217,North Indian
+Pretoria,Waterkloof,3,4.166666666666667,261.6666666666667,3.0,490,Cafe
+Gurgaon,"Raheja Mall, Sohna Road",3,2.8333333333333335,600.0,2.0,203,Biryani
+Pasig City,Kapitolyo,3,4.633333333333334,933.3333333333334,3.0,2090,Filipino
+Singapore,"Marina Centre, Downtown Core",3,3.5666666666666664,183.33333333333334,4.0,89,Asian
+Auckland,Britomart,3,4.566666666666666,45.0,3.0,1802,American
+Auckland,Mt Eden,3,4.166666666666667,61.666666666666664,3.0,864,Cafe
+Patna,Sri Krishnapuri,3,3.3333333333333335,633.3333333333334,2.0,170,North Indian
+Gurgaon,"Hong Kong Bazaar Mall, Sector 57, Gurgaon",3,3.0,466.6666666666667,2.0,333,American
+Lucknow,Hazratganj,3,4.166666666666667,600.0,2.0,1185,Cafe
+New Delhi,Karampura,3,3.533333333333333,383.3333333333333,1.0,293,North Indian
+Sharjah,Abu Shagara,3,3.933333333333333,91.66666666666667,3.0,867,Indian
+Sharjah,Al Majaz,3,4.033333333333333,83.33333333333333,4.0,551,Fast Food
+Sharjah,University City,3,4.166666666666667,103.33333333333333,4.0,198,Cafe
+Ludhiana,Gurdev Nagar,3,3.9,1200.0,3.0,372,Cafe
+Gurgaon,"Le Meridien Gurgaon, MG Road",3,3.6999999999999997,3366.6666666666665,4.0,279,Finger Food
+Gurgaon,"Leisure Inn, Sector 14, Gurgaon",3,3.0,1500.0,3.0,35,North Indian
+Patna,Lodipur,3,3.4,866.6666666666666,3.0,343,North Indian
+Surat,Adajan Gam,3,3.933333333333333,733.3333333333334,3.0,497,Chinese
+Surat,Athwa,3,4.033333333333334,616.6666666666666,3.0,667,Chinese
+Surat,City Light,3,4.133333333333333,733.3333333333334,2.0,866,Cafe
+Kochi,Kakkanad,3,3.8000000000000003,650.0,2.0,656,Cafe
+Gurgaon,Omaxe Gurgaon Mall,3,3.3666666666666667,533.3333333333334,2.0,270,Bakery
+Pretoria,Brooklyn,3,4.3999999999999995,376.6666666666667,4.0,604,African
+Bhopal,TT Nagar,3,4.0,633.3333333333334,2.0,360,Fast Food
+New Delhi,"Sheraton New Delhi Hotel, Saket",3,4.066666666666666,3333.3333333333335,4.0,802,Chinese
+Manchester,Spinningfields,3,4.333333333333333,45.0,2.0,1730,Argentine
+Mandaluyong City,"SM Megamall, Ortigas, Mandaluyong City",3,4.7,1333.3333333333333,4.0,930,Japanese
+New Delhi,"TDI Mall, Rajouri Garden",3,3.5,766.6666666666666,2.0,479,Burger
+New Delhi,"Taj Vivanta, Khan Market",3,3.6333333333333333,2900.0,4.0,1018,Chinese
+Goa,Anjuna,3,4.566666666666666,1300.0,4.0,1341,Fast Food
+Goa,Baga,3,4.1000000000000005,1166.6666666666667,4.0,3958,North Indian
+Gainesville,Flowery Branch,3,4.066666666666666,25.0,2.0,453,American
+Ankara,Gazi Osman Pa��a,3,4.466666666666667,210.0,4.0,307,World Cuisine
+Tampa Bay,Seminole Heights,3,4.433333333333334,30.0,3.0,4458,International
+Birmingham,"Bullring Shopping Centre, Southside",3,3.8333333333333335,38.333333333333336,2.0,96,Burger
+Gurgaon,Sector 12,3,2.0,733.3333333333334,2.0,13,North Indian
+Gurgaon,Sector 43,3,3.4333333333333336,533.3333333333334,2.0,361,North Indian
+Gurgaon,"The Bristol Hotel, DLF Phase 1",3,3.1666666666666665,2300.0,4.0,126,Continental
+Gurgaon,"The Westin Gurgaon, Sector 29",3,3.8666666666666667,3000.0,4.0,1056,Italian
+Gurgaon,"Two Horizon Center, Golf Course Road",3,3.6666666666666665,1800.0,4.0,156,Bakery
+Faridabad,Sector 41,3,1.0,483.3333333333333,2.0,7,North Indian
+Faridabad,Sector 42,3,0.0,400.0,1.0,1,North Indian
+New Delhi,"The Park, Connaught Place",3,3.4666666666666663,3666.6666666666665,4.0,1141,Continental
+New Delhi,"The Uppal, Aerocity",3,3.0666666666666664,2000.0,4.0,37,Bakery
+New Delhi,"The Village Restaurant Complex, Khel Gaon Marg",3,3.8333333333333335,1933.3333333333333,3.0,1133,Chinese
+S��o Paulo,Itaim Bibi,3,2.8333333333333335,83.33333333333333,3.0,35,Brazilian
+S��o Paulo,Jardim Paulista,3,3.733333333333333,206.66666666666666,4.0,121,BBQ
+Faridabad,"Hotel Saffron Kiran, Faridabad",3,0.0,1400.0,3.0,0,North Indian
+Faridabad,"Parsavnath City Mall, Sector 12, Faridabad",3,2.0,433.3333333333333,2.0,27,Cafe
+New Delhi,Uday Park,3,3.733333333333333,650.0,2.0,615,Cafe
+Gurgaon,Sector 8,3,2.0,266.6666666666667,1.0,23,Bakery
+Kochi,Panampilly Nagar,3,4.033333333333333,700.0,2.0,1318,Continental
+New Delhi,"Maidens Hotel, Civil Lines",3,3.1333333333333333,2733.3333333333335,4.0,113,European
+Noida,Sector 7,3,2.0,500.0,2.0,123,North Indian
+Bras�_lia,�guas Claras,3,3.6666666666666665,86.66666666666667,4.0,47,Bar Food
+Cape Town,CBD,3,4.1000000000000005,230.0,2.0,1035,Cafe
+Cape Town,Green Point,3,3.733333333333333,333.3333333333333,3.0,877,Burger
+New Delhi,Essex Farms,3,3.5,1200.0,3.0,502,Bakery
+New Delhi,"Fun City Mall, Prashant Vihar",3,0.0,433.3333333333333,1.0,3,Ice Cream
+Mangalore,Kadri,3,3.6999999999999997,783.3333333333334,3.0,644,Chinese
+Noida,"Harsha Mall, Greater Noida",3,2.9,433.3333333333333,2.0,81,North Indian
+Noida,"Hotel Golf View, Sector 37, Noida",3,1.0,1500.0,3.0,7,North Indian
+Dubai,"The Dubai Mall,Downtown Dubai",3,4.066666666666666,241.66666666666666,3.0,3316,American
+Kanpur,Swaroop Nagar,3,3.6999999999999997,516.6666666666666,2.0,326,Bakery
+New Delhi,"Pride Plaza Hotel, Aerocity",3,1.0333333333333334,2000.0,4.0,7,Bakery
+New Delhi,"Roseate House, Aerocity",3,2.1666666666666665,2566.6666666666665,4.0,37,Continental
+Kochi,Kacheripady,3,4.066666666666666,900.0,2.0,736,Chinese
+New Delhi,"Metro Walk Mall, Rohini",3,3.1333333333333333,833.3333333333334,3.0,325,Fast Food
+Noida,"Park Plaza Hotel, Sector 55, Noida",3,3.5666666666666664,1766.6666666666667,4.0,285,Continental
+Dehradun,Jakhan,3,4.3999999999999995,916.6666666666666,4.0,211,Chinese
+Nagpur,Civil Lines,3,3.966666666666667,516.6666666666666,2.0,550,Cafe
+Nagpur,Dharampeth,3,3.9333333333333336,450.0,2.0,443,Cafe
+Nagpur,Sitabuldi,3,3.7000000000000006,1050.0,3.0,473,American
+Mumbai,Lower Parel,3,4.133333333333334,1233.3333333333333,3.0,6686,Bakery
+Mumbai,Malad West,3,4.333333333333333,933.3333333333334,2.0,3960,American
+Mysore,Chamrajpura,3,3.6666666666666665,663.3333333333334,3.0,575,Andhra
+Dalton,Ringgold,3,4.2,10.0,1.0,484,American
+Noida,Sector 20,3,1.8666666666666665,400.0,1.0,25,North Indian
+Noida,Sector 21,3,2.1,383.3333333333333,1.0,54,Fast Food
+Noida,Sector 26,3,2.1999999999999997,366.6666666666667,1.0,116,North Indian
+Rio de Janeiro,Copacabana,3,4.466666666666667,106.66666666666667,3.0,64,Beverages
+Rio de Janeiro,Ipanema,3,4.7,126.66666666666667,4.0,91,Brazilian
+Bangalore,Koramangala 5th Block,3,4.5,1050.0,2.0,15328,American
+Bhopal,"DB City, Maharana Pratap Nagar",3,4.033333333333333,883.3333333333334,3.0,478,Chinese
+Ranchi,Hindpiri,3,3.5666666666666664,500.0,1.0,576,Chinese
+Ranchi,Kanka,3,3.266666666666667,400.0,2.0,263,Fast Food
+Indore,New Palasia,3,4.033333333333334,966.6666666666666,3.0,1138,Cafe
+Mysore,Jayalakhsmipuram,3,3.8333333333333335,933.3333333333334,2.0,750,North Indian
+Noida,Sector 60,3,0.0,316.6666666666667,1.0,2,North Indian
+Dalton,Calhoun,3,4.166666666666667,20.0,2.0,367,American
+Dalton,Fort Oglethorpe,3,4.366666666666666,20.0,2.0,441,American
+Varanasi,Bhelupur,3,3.5,416.6666666666667,2.0,281,Beverages
+Varanasi,Dashaswmedh Road,3,3.6666666666666665,300.0,2.0,194,North Indian
+Varanasi,Lanka,3,3.4,600.0,3.0,353,North Indian
+Mysore,Gokulam,3,3.6333333333333333,516.6666666666666,2.0,869,North Indian
+New Delhi,"Bellagio, Ashok Vihar Phase 2",3,3.3000000000000003,1200.0,3.0,415,Chinese
+Nashik,Anand Wali Goan,3,3.6666666666666665,666.6666666666666,3.0,292,North Indian
+Noida,Sector 39,3,3.1333333333333333,550.0,2.0,80,North Indian
+Noida,Sector 5,3,2.433333333333333,216.66666666666666,1.0,176,Bakery
+Chennai,Velachery,3,4.5,1300.0,3.0,4398,North Indian
+Dehradun,Hathibarkala Salwala,3,4.0,800.0,3.0,720,Chinese
+Pune,Kalyani Nagar,3,4.2,1300.0,3.0,2317,Finger Food
+Johannesburg,Parkhurst,3,4.066666666666666,350.0,4.0,3092,American
+Kanpur,Ashok Nagar,3,3.733333333333333,733.3333333333334,3.0,172,North Indian
+Vizag,Siripuram,2,4.0,500.0,2.0,257,Burger
+Vizag,Maharani Peta,2,3.6500000000000004,500.0,2.0,141,Fast Food
+Vizag,Lawsons Bay,2,3.7,525.0,2.0,329,Andhra
+Vizag,Kirlampudi Layout,2,4.35,1300.0,3.5,372,Cafe
+Vizag,Dwaraka Nagar,2,4.25,450.0,1.5,500,Pizza
+Ahmedabad,Navrangpura,2,4.2,650.0,2.0,721,Cafe
+Ahmedabad,Gurukul,2,4.05,650.0,2.0,1176,Italian
+Ahmedabad,Ellis Bridge,2,4.5,400.0,2.0,863,Desserts
+Agra,"Radisson Blu, Tajganj",2,3.8499999999999996,1800.0,2.5,149,North Indian
+Agra,"ITC Mughal, Tajganj",2,4.15,2500.0,4.0,174,Mughlai
+Varanasi,Sigra,2,3.35,250.0,2.0,135,Cafe
+Varanasi,"Radisson Hotel, Nadesar",2,3.3,850.0,3.5,101,Cafe
+��stanbul,Kuru�_e��me,2,3.85,145.0,4.0,1562,Italian
+Agra,Civil Lines,2,4.1,700.0,2.5,264,North Indian
+Abu Dhabi,"World Trade Center Mall, Al Markaziya",2,4.45,375.0,4.0,636,Chinese
+Abu Dhabi,"Al Wahda Mall, Al Wahda",2,4.35,205.0,4.0,503,Asian
+Abu Dhabi,Al Dhafrah,2,4.35,110.0,2.5,695,Italian
+Abu Dhabi,"Abu Dhabi Mall, Tourist Club Area  (Al Zahiyah)",2,4.6,225.0,4.0,583,American
+Jakarta,Senopati,2,4.300000000000001,285000.0,3.0,805,Burger
+Savannah,Tybee Island,2,3.8499999999999996,25.0,2.0,1192,Seafood
+Aurangabad,Usmanpura,2,3.3,475.0,2.0,147,North Indian
+Pune,Senapati Bapat Road,2,4.15,1000.0,2.5,2528,Continental
+Pune,Baner,2,3.95,1600.0,3.5,882,Continental
+Puducherry,"The Promenade, White Town",2,3.8,1500.0,4.0,381,Chinese
+Jakarta,"Grand Indonesia Mall, Thamrin",2,4.35,500000.0,3.0,2401,Desserts
+Jaipur,Vaishali Nagar,2,3.25,1100.0,3.0,356,Cafe
+Jaipur,Lal Kothi,2,4.15,675.0,2.0,346,Cafe
+Jaipur,"Holiday Inn Jaipur City Centre, Bais Godam",2,4.4,2400.0,4.0,728,Chinese
+Jaipur,Civil Lines,2,4.05,1250.0,3.0,700,Cafe
+New Delhi,Pragati Maidan,2,3.9,750.0,2.0,2313,Biryani
+New Delhi,"Premier Inn, Shalimar Bagh",2,3.05,2100.0,4.0,50,North Indian
+Indore,Old Palasia,2,3.9,825.0,3.0,710,Cafe
+Indore,Bhawar Kuan,2,3.9,1075.0,3.0,338,North Indian
+Hyderabad,Madhapur,2,4.3,800.0,2.5,960,Desserts
+Ranchi,Harmu,2,3.45,700.0,2.0,132,European
+Bangalore,Sarjapur Road,2,4.2,1600.0,3.0,6110,Continental
+Bangalore,Marathahalli,2,4.5,1300.0,3.0,7890,Asian
+Sandton,"Pineslopes Shopping Centre, Fourways",2,4.35,315.0,4.0,578,Mexican
+Sandton,Bryanston,2,4.4,350.0,3.5,1046,Contemporary
+Rio de Janeiro,Leme,2,4.2,145.0,3.0,15,Brazilian
+Rio de Janeiro,Leblon,2,4.5,185.0,4.0,38,Bakery
+Kochi,Edappally,2,4.1,475.0,1.5,943,Kerala
+Hyderabad,Hitech City,2,4.3,1250.0,2.5,3235,Mexican
+Hyderabad,Banjara Hills,2,4.800000000000001,1650.0,3.0,2132,European
+Hepburn Springs,Hepburn Springs,2,3.8,13.5,1.5,285,Cafe
+Guwahati,Ulubari,2,4.25,1150.0,3.5,1101,Chinese
+Guwahati,Chandmari,2,4.4,550.0,2.0,416,Cafe
+Guwahati,"Anil Plaza, Christian Basti",2,4.25,1100.0,3.0,754,Cafe
+New Delhi,"Radisson Blu, Paschim Vihar",2,3.2,2250.0,4.0,76,Desserts
+New Delhi,Mathura Road,2,2.1,850.0,2.5,280,North Indian
+Kolkata,"Sector 5, Salt Lake",2,4.25,1550.0,3.0,7006,Continental
+Kolkata,"Acropolis Mall, Kasba ",2,4.4,1300.0,3.0,2048,Asian
+Kochi,"LuLu Mall, Edappally",2,4.25,775.0,2.0,1204,Cafe
+Kochi,Kaloor,2,4.2,750.0,2.0,493,Cafe
+Gurgaon,Sector 57,2,3.0,450.0,1.5,118,Chinese
+Gurgaon,Sector 54,2,3.15,1050.0,2.5,253,Lebanese
+Gurgaon,Sector 50,2,1.65,600.0,1.5,20,Continental
+Gurgaon,"Vivanta by Taj, Sector 44, Gurgaon",2,3.9,3750.0,4.0,524,North Indian
+Gurgaon,"Trident, Udyog Vihar",2,3.4,2500.0,4.0,63,Finger Food
+Gurgaon,"The Westin Sohna Resort & Spa, Sohna Road",2,3.55,3000.0,4.0,67,Chinese
+Gurgaon,"The Habitare Hotel, Sector 14",2,3.0,1200.0,2.5,16,Japanese
+Gurgaon,Sector 30,2,3.9,1250.0,2.5,341,Healthy Food
+Gurgaon,"Sahara Mall, MG Road",2,3.0,1200.0,2.5,368,Finger Food
+Gurgaon,Sadar Bazar,2,3.1500000000000004,225.0,1.0,31,Mithai
+Gurgaon,"Suncity Business Tower, Golf Course Road",2,3.95,1200.0,2.5,1440,North Indian
+Gurgaon,South City 1,2,0.0,700.0,2.0,0,Finger Food
+Pretoria,"Menlyn Shopping Centre, Menlyn",2,3.7,305.0,3.5,346,Cafe
+Pretoria,Faerie Glen,2,4.05,445.0,4.0,170,Cafe
+Birmingham,City Centre,2,4.4,42.5,3.0,248,Italian
+Bhubaneshwar,Sahid Nagar,2,4.0,700.0,2.0,105,Cafe
+Bhubaneshwar,"BMC Bhawani Mall, Sahid Nagar",2,4.0,525.0,2.0,668,Cafe
+Pocatello,Lava Hot Springs,2,3.6,5.0,1.0,150,Asian
+Pensacola,Perdido Key,2,4.550000000000001,25.0,2.0,1563,Greek
+Gurgaon,"Ninex City Mart Mall, Sohna Road",2,3.3499999999999996,975.0,2.0,199,Cafe
+New Delhi,Lajpat Nagar 4,2,3.8,325.0,1.5,1092,North Indian
+Auckland,Federal Street,2,4.699999999999999,75.0,3.5,1294,Cafe
+Pasay City,"SM by the Bay, Mall of Asia Complex, Pasay City",2,4.1,2000.0,4.0,1197,Asian
+Orlando,Mills 50,2,4.5,22.5,2.0,1863,Asian
+Puducherry,Auroville,2,3.8,575.0,2.5,686,Bakery
+Pretoria,"The Club Centre, Hazelwood, Near Waterkloof",2,4.3,425.0,4.0,519,European
+Singapore,"Lavender, Kallang",2,3.45,60.0,3.5,63,American
+Sharjah,Al Nahda,2,3.3,65.0,2.5,296,Bakery
+Sharjah,Al Mareija,2,4.15,85.0,3.0,696,Pakistani
+New Delhi,Kapashera,2,3.2,650.0,2.0,95,North Indian
+New Delhi,"Jaypee Siddharth, Rajendra Place",2,3.45,3250.0,4.0,322,European
+London,"Upper St Martin's Lane, Covent Garden",2,4.5,42.5,2.5,1235,Indian
+London,Mayfair,2,4.6,110.0,4.0,706,Chinese
+Gurgaon,"Hotel Haute.Monde, Sector 15",2,2.8,1150.0,3.0,19,Finger Food
+Gurgaon,"Hotel Grenville, MG Road",2,1.4,1050.0,2.5,17,North Indian
+Gurgaon,"Hotel Clark Inn, Sector 15",2,1.4,1400.0,3.0,9,North Indian
+New Delhi,Shanti Niketan Marg,2,3.0999999999999996,575.0,1.5,114,Cafe
+Birmingham,Moseley,2,2.0,32.5,2.5,66,Greek
+Patna,Khajpura,2,3.5,625.0,2.5,114,Chinese
+Gurgaon,"Fortune Select Excalibur, Sohna Road",2,3.8,1500.0,3.5,153,Bakery
+Gurgaon,"DoubleTree by Hilton, Sector 56",2,3.5,2500.0,4.0,110,European
+Gurgaon,"DLF Star Mall, Sector 30",2,4.15,2300.0,3.5,306,North Indian
+Gurgaon,"Kingdom of Dreams, Sector 29",2,3.7,750.0,2.5,543,Lucknowi
+Gurgaon,"JMD Regent Arcade Mall, MG Road",2,3.2,1425.0,3.0,161,Japanese
+Gurgaon,Hyatt Place Gurgaon,2,1.9,1800.0,3.5,73,Cafe
+Ludhiana,Civil Lines,2,4.05,900.0,2.0,326,Italian
+New Delhi,"Hotel Regent Grand, Karol Bagh",2,1.5,750.0,2.0,8,Cafe
+New Delhi,"Hotel Classic Diplomat, Mahipalpur",2,0.0,900.0,2.5,1,North Indian
+New Delhi,"Hotel City Park, Pitampura",2,3.3499999999999996,2250.0,4.0,278,Finger Food
+New Delhi,"Hotel Broadway, Daryaganj",2,3.65,1550.0,3.5,367,Finger Food
+New Delhi,"Holiday Inn, Mayur Vihar",2,3.55,1900.0,3.5,302,Continental
+New Delhi,"Southern Park Mall, Saket",2,3.45,1850.0,3.5,396,Continental
+Gurgaon,"Crowne Plaza, Sector 29",2,3.8,4250.0,4.0,312,North Indian
+Gurgaon,"Courtyard by Marriott, Sushant Lok",2,1.6,2600.0,4.0,9,Chinese
+Gurgaon,"Country Inn & Suites by Carlson, Sector 12",2,3.25,1400.0,3.0,44,Continental
+Gurgaon,"Best Western Skycity Hotel, Sector 15, Gurgaon",2,2.8499999999999996,2000.0,3.5,28,Japanese
+Gurgaon,"Ambience Mall, Gurgaon",2,4.15,1700.0,3.5,2689,North Indian
+Gurgaon," ILD Trade Centre Mall, Sohna Road",2,3.05,575.0,1.5,96,Cafe
+Goa,Candolim,2,4.0,750.0,3.0,1015,Goan
+Ghaziabad,Surya Nagar,2,3.25,475.0,1.5,194,North Indian
+New Delhi,"The Grand New Delhi, Vasant Kunj",2,3.45,2925.0,4.0,242,American
+Manchester,"The Midland, Deansgate",2,4.25,107.5,3.5,181,European
+Manchester,Rusholme,2,4.1,30.0,2.0,158,Indian
+Manchester,Oxford Road,2,3.5,32.5,2.0,126,Fast Food
+Manchester,Market Street,2,4.1,60.0,3.5,510,Italian
+Manchester,Deansgate,2,4.2,70.0,3.5,756,British
+Manchester,Cheetham Hill,2,3.3,25.0,2.0,37,American
+Ankara,K�_�_�_k Esat,2,4.5,45.0,2.0,181,Kebab
+Ankara,K۱z۱lay,2,4.0,90.0,3.0,226,Cafe
+Faridabad,Sector 34,2,2.7,600.0,1.5,57,Mithai
+Faridabad,Sector 29,2,1.55,350.0,1.5,12,Cafe
+Faridabad,Sector 19,2,3.15,450.0,1.5,225,North Indian
+Faridabad,"The Atrium, Suraj Kund",2,3.05,1050.0,2.5,28,Bakery
+New Delhi,"The Lodhi, Lodhi Road",2,3.3499999999999996,1700.0,2.5,189,Bakery
+New Delhi,"West End Mall, Janak Puri",2,2.75,425.0,1.5,238,American
+New Delhi,Vikas Marg,2,1.7,300.0,1.0,19,Chinese
+Faridabad,"Eldeco Station 1 Mall, Sector 12, Faridabad",2,1.4,225.0,1.0,14,Desserts
+Taguig City,"SM Aura Premier, Bonifacio Global City, Taguig City",2,4.6,2400.0,4.0,1153,American
+S��o Paulo,Rep�_blica,2,4.35,275.0,4.0,83,Brazilian
+S��o Paulo,Consola�_��o,2,3.5999999999999996,85.0,3.5,20,Brazilian
+S��o Paulo,"Bela Vista, Centro",2,4.45,250.0,4.0,66,Italian
+New Delhi,"Ginger Hotel, Vivek Vihar",2,2.0,1200.0,2.5,757,North Indian
+New Delhi,Friends Colony,2,4.050000000000001,2325.0,3.0,1949,Cafe
+New Delhi,Feroze Shah Road,2,2.1,150.0,1.0,3011,North Indian
+Noida,"Shopprix Mall, Sector 61, Noida",2,1.55,500.0,1.5,9,Bakery
+Noida,Sector 8,2,1.6,300.0,1.0,10,Bakery
+Cape Town,Gardens,2,4.45,300.0,3.5,637,Burger
+Dubai,Al Karama,2,4.199999999999999,90.0,2.0,2729,Indian
+Doha,Umm Ghuwailina,2,4.2,280.0,4.0,254,Indian
+Noida,"Fortune Inn Grazia, Sector 27, Noida",2,3.3,1750.0,3.5,94,Chinese
+New Delhi,"ibis New Delhi, Aerocity",2,1.55,900.0,2.0,9,Ice Cream
+Orlando,Disney: Downtown Disney,2,4.5,42.5,3.5,2123,American
+Mangalore,Lalbagh,2,3.8499999999999996,700.0,2.0,484,Continental
+New Delhi,"DLF Emporio Mall, Vasant Kunj",2,3.65,1550.0,3.0,201,Cafe
+Mumbai,Powai,2,4.35,1250.0,3.0,3425,North Indian
+Mumbai,Borivali West,2,4.05,925.0,2.5,2253,Healthy Food
+Des Moines,Clive,2,4.05,25.0,2.0,907,Asian
+Des Moines,Ames,2,4.7,25.0,2.0,1595,American
+Dehradun,Karanpur,2,3.9,525.0,3.0,324,Cafe
+Des Moines,West Des Moines,2,4.1,32.5,2.5,687,Latin American
+Noida,Sector 1,2,0.0,350.0,1.0,2,Fast Food
+Noida,"Mosaic Hotels, Sector 18, Noida ",2,3.25,1950.0,3.5,196,Continental
+Noida,"Logix Cyber Park, Sector 62, Noida",2,0.0,150.0,1.0,0,Fast Food
+Noida,"Jaypee Greens, Greater Noida, Noida",2,1.65,1850.0,3.5,30,Continental
+Chandigarh,Sector 8,2,4.25,550.0,2.0,605,Burger
+Chandigarh,Sector 7,2,3.85,1500.0,3.0,903,Italian
+Chandigarh,Sector 26,2,4.4,1550.0,3.0,1678,American
+Des Moines,East Village,2,4.5,17.5,1.5,1803,Burger
+Noida,Sector 55,2,1.45,225.0,1.0,4,Chinese
+New Delhi,"DDA Market, Kalu Sarai, Hauz Khas",2,1.5,200.0,1.0,5,Bakery
+New Delhi,"Crowne Plaza, Mayur Vihar Phase 1",2,3.35,2500.0,4.0,127,Finger Food
+New Delhi,"Crowne Plaza Hotel, Rohini",2,3.6,1750.0,3.5,119,Bakery
+Varanasi,Nadesar,2,3.5,475.0,2.5,159,North Indian
+Varanasi,Assi Ghat,2,3.55,575.0,2.5,208,Cafe
+Noida,Sector 30,2,3.7,700.0,2.0,295,Cafe
+Colombo,"Havelock Town, Colombo 05",2,4.15,2400.0,2.5,227,Cafe
+Colombo,"Bambalapitiya, Colombo 04",2,2.9,1900.0,2.5,358,Chinese
+Coimbatore,Saibaba Colony,2,4.550000000000001,525.0,2.0,421,Bakery
+Coimbatore,RS Puram,2,4.25,900.0,2.5,524,North Indian
+Dehradun,Chukkuwala,2,3.7,650.0,3.0,217,North Indian
+Cape Town,"Victoria Wharf, V & A Waterfront",2,4.25,420.0,3.5,764,Burger
+Cape Town,V & A Waterfront,2,3.9499999999999997,385.0,4.0,654,Cafe
+Cape Town,Sea Point,2,4.6,177.5,2.5,476,Cafe
+Chennai,T. Nagar,2,4.45,1750.0,3.5,5058,Continental
+Chennai,Nungambakkam,2,4.4,1100.0,3.0,3467,North Indian
+Chennai,Anna Nagar East,2,4.1,775.0,2.0,2023,Continental
+Noida,Sector 40,2,1.7,325.0,1.0,24,Chinese
+Noida,Sector 4,2,1.65,325.0,1.5,11,North Indian
+Nashik,"Bon Vivant, College Road",2,3.55,600.0,2.5,226,Cafe
+New Delhi,Anand Lok,2,3.8,925.0,2.0,2411,Chinese
+Cedar Rapids/Iowa City,Coralville,2,3.9499999999999997,25.0,2.0,321,American
+Ankara,Balgat,2,4.4,85.0,3.0,336,Kebab
+Amritsar,Basant Nagar,2,3.65,500.0,1.5,496,North Indian
+Ahmedabad,Vastrapur,2,3.95,875.0,2.5,701,Cafe
+��stanbul,Moda,1,4.0,55.0,2.0,591,Cafe
+Abu Dhabi,Al Mushrif,1,4.2,100.0,3.0,228,Fast Food
+Abu Dhabi,"Crowne Plaza Abu Dhabi, Al Markaziya",1,4.4,350.0,4.0,246,Thai
+Abu Dhabi,"Dalma Mall, Mussafah Sanaiya",1,4.0,120.0,3.0,355,Indian
+Abu Dhabi,Madinat Zayed,1,3.6,60.0,2.0,268,Indian
+Abu Dhabi,"Madinat Zayed Shopping Centre, Madinat Zayed ",1,4.5,100.0,3.0,162,Filipino
+Agra,Rakabganj,1,4.1,550.0,2.0,121,South Indian
+Agra,Khandari,1,3.6,800.0,3.0,59,Rajasthani
+Agra,"Courtyard by Marriott Agra, Tajganj",1,4.0,2000.0,4.0,45,North Indian
+Vizag,"CMR Central Mall, Maddilapalem",1,4.6,600.0,2.0,289,Pizza
+Vineland Station,Vineland Station,1,4.3,70.0,4.0,204,Italian
+Victor Harbor,Victor Harbor,1,3.6,20.0,2.0,96,Coffee and Tea
+Vernonia,Vernonia,1,4.3,10.0,1.0,88,Coffee and Tea
+Varanasi,Sunderpur,1,3.5,700.0,3.0,57,Chinese
+Varanasi,Shivala,1,3.5,1000.0,4.0,83,Japanese
+Varanasi,Godaulia,1,4.1,150.0,1.0,158,Street Food
+Ankara,"Armada AVM, S�_���_t�_z�_, Yenimahalle",1,4.2,70.0,3.0,134,Cafe
+Amritsar,Hathi Gate,1,4.0,100.0,1.0,52,Beverages
+Allahabad,"Vinayak City Centre Mall, Civil Lines",1,3.3,800.0,3.0,58,Mughlai
+Allahabad,Tagore Town,1,3.5,400.0,2.0,134,South Indian
+Albany,Sylvester,1,3.4,10.0,1.0,20,American
+Ahmedabad,"The Fern, Sola",1,4.1,1200.0,3.0,192,North Indian
+Nagpur,Ramdaspeth,1,4.0,1000.0,3.0,306,Chinese
+Nagpur,Pratap Nagar,1,4.5,600.0,2.0,520,Cafe
+Nagpur,Mohan Nagar,1,4.4,1200.0,3.0,257,North Indian
+Nagpur,Dhantoli,1,4.3,1100.0,3.0,270,Continental
+Mysore,"Pai Hotels, Doora",1,3.7,1000.0,3.0,132,North Indian
+Mysore,Kuvempunagar,1,3.5,700.0,2.0,127,North Indian
+Mysore,Ittige Gudu,1,3.8,1700.0,4.0,162,Continental
+New Delhi,"City Centre Mall, Rohini",1,3.4,1200.0,3.0,134,North Indian
+New Delhi,Chhatarpur,1,2.7,500.0,2.0,23,North Indian
+New Delhi,Aaya Nagar,1,0.0,500.0,2.0,2,Cuisine Varies
+New Delhi,"ARSS Mall, Paschim Vihar",1,3.1,500.0,2.0,117,North Indian
+Nashik,"SSK Solitaire, Satpur",1,3.4,900.0,3.0,71,North Indian
+Nashik,Parijat Nagar,1,3.8,1100.0,4.0,164,North Indian
+Nashik,"City Center, Parijat Nagar",1,3.8,1500.0,4.0,117,North Indian
+New Delhi,"Centaur Hotel, Aerocity",1,0.0,1500.0,3.0,2,Cafe
+New Delhi,"Best Western Taurus Hotel, Mahipalpur",1,2.7,1500.0,3.0,9,North Indian
+Mangalore,Bhavathi,1,4.2,500.0,2.0,281,Seafood
+New Delhi,Durga Puri,1,2.9,350.0,1.0,8,North Indian
+New Delhi,Dr. Zakir Hussain Marg,1,2.9,300.0,1.0,7,Fast Food
+Mysore,Doora,1,4.2,300.0,1.0,392,South Indian
+Mumbai,Vile Parle East,1,3.6,1000.0,3.0,1515,Cafe
+Mumbai,"Versova, Andheri West",1,4.1,1000.0,3.0,1295,Cafe
+Mumbai,"Ramee Guestline Hotel, Juhu",1,4.0,1200.0,3.0,536,Street Food
+Mumbai,"Majiwada, Thane West",1,3.9,1000.0,3.0,317,Cafe
+Mumbai,"Linking Road, Bandra West",1,3.8,1000.0,3.0,146,Cafe
+Mumbai,Juhu,1,3.8,1100.0,3.0,617,Continental
+Mumbai,"Hill Road, Bandra West",1,4.1,1000.0,3.0,2040,Cafe
+Mumbai,Fort,1,4.2,1500.0,3.0,1606,Fast Food
+Mumbai,Borivali East,1,4.0,1000.0,3.0,156,Asian
+Mumbai,Azad Nagar,1,4.0,800.0,2.0,5145,Pizza
+Nagpur,Vivekanand Nagar,1,3.8,1000.0,3.0,45,Chinese
+Nagpur,Sadar,1,4.2,1300.0,3.0,275,North Indian
+Makati City,"Century City Mall, Poblacion, Makati City",1,4.8,1100.0,3.0,314,French
+New Delhi,"Gourmet Hub, Pashim Vihar",1,3.4,500.0,2.0,33,Burger
+New Delhi,"Garden of Five Senses, Saket",1,4.2,3300.0,4.0,1561,European
+Montville,Montville,1,2.4,30.0,3.0,193,Coffee and Tea
+Monroe,Monroe,1,3.6,25.0,2.0,65,Italian
+Mohali,Sector 70,1,4.3,550.0,2.0,99,Continental
+Miller,Miller,1,3.4,0.0,1.0,11,Unknown
+Middleton Beach,Middleton Beach,1,3.8,30.0,3.0,176,Bar Food
+Mc Millan,Mc Millan,1,2.4,10.0,1.0,17,Breakfast
+Mayfield,Mayfield,1,2.9,20.0,2.0,11,Asian
+Mangalore,"The Ocean Pearl, Kodailbail",1,3.7,500.0,2.0,175,South Indian
+Mangalore,Kodailbail,1,4.1,800.0,3.0,245,Seafood
+Mangalore,Kankanady,1,3.7,1600.0,4.0,193,North Indian
+Mangalore,KS Rao Nagar,1,3.7,1000.0,3.0,173,North Indian
+Mangalore,Hampankatta,1,3.6,500.0,2.0,84,Cafe
+Mangalore,"Goldfinch Hotel, Balmatta",1,3.5,1500.0,4.0,183,North Indian
+Macedon,Macedon,1,3.5,20.0,2.0,31,Cafe
+Ludhiana,"Westend Mall, Rajguru Nagar",1,3.9,1500.0,3.0,154,North Indian
+Ludhiana,"Silver Arc Mall, Gurdev Nagar",1,3.8,1600.0,3.0,53,European
+Ludhiana,Shastri Nagar,1,4.6,800.0,2.0,196,North Indian
+Ludhiana,Sarabha Nagar,1,4.2,800.0,2.0,210,Cafe
+Ludhiana,Rajguru Nagar,1,3.9,1400.0,3.0,80,North Indian
+Ludhiana,PAU,1,3.5,1000.0,3.0,116,North Indian
+Ludhiana,"Hyatt Regency, Rajguru Nagar",1,4.3,2000.0,4.0,87,Mediterranean
+Ludhiana,BRS Nagar,1,4.1,1400.0,3.0,191,North Indian
+Ludhiana,Aggar Nagar,1,3.5,1500.0,3.0,17,North Indian
+Ludhiana,"A Hotel, Gurdev Nagar",1,3.6,800.0,2.0,93,North Indian
+New Delhi,"Holiday Inn, Aerocity",1,3.3,1000.0,3.0,30,Bakery
+Mangalore,Attavar,1,3.6,600.0,2.0,209,Cafe
+Mandaluyong City,"Edsa Shangri-La, Ortigas, Mandaluyong City",1,4.4,4000.0,4.0,270,Seafood
+Manchester,Levenshulme,1,3.9,35.0,2.0,150,Pakistani
+Makati City,"Little Tokyo, Legaspi Village, Makati City",1,4.5,1200.0,3.0,591,Japanese
+New Delhi,"Kasbah, Greater Kailash (GK) 1",1,4.5,2000.0,4.0,524,North Indian
+New Delhi,Jor Bagh,1,3.1,450.0,1.0,35,North Indian
+New Delhi,JW Marriott New Delhi,1,3.3,4500.0,4.0,15,Finger Food
+Lucknow,Sadar Bazaar,1,4.0,700.0,2.0,587,Cafe
+Lucknow,"Royal Inn, Hazratganj",1,4.2,1000.0,3.0,411,North Indian
+Lucknow,"Riverside Mall, Gomti Nagar",1,4.7,1600.0,4.0,1069,North Indian
+Lucknow,Renaissance Lucknow Hotel,1,4.2,2000.0,4.0,149,North Indian
+Lucknow,Lalbagh,1,4.2,1100.0,3.0,762,North Indian
+Lucknow,Aminabad,1,4.9,300.0,1.0,1057,Mughlai
+Lorn,Lorn,1,3.6,20.0,2.0,18,Breakfast
+London,"Walker's Court, Soho",1,4.6,40.0,3.0,418,Ramen
+London,"Tavistock Court, Covent Garden",1,4.1,30.0,2.0,473,American
+London,"Portman Mews South, Marble Arch",1,4.5,45.0,3.0,367,Indian
+London,"Long Acre, Covent Garden",1,3.8,30.0,2.0,400,American
+London,"Lexington Street, Soho",1,4.9,20.0,2.0,161,Taiwanese
+Macon,Bonaire,1,3.9,25.0,2.0,146,Coffee and Tea
+London,"Conduit Street, Mayfair",1,4.5,100.0,4.0,148,British
+London,Chelsea,1,4.7,230.0,4.0,320,French
+London,"Charlotte Street, Fitzrovia",1,4.6,60.0,3.0,436,Japanese
+London,"Broadwick Street, Soho",1,4.7,90.0,4.0,1326,Chinese
+London,"Boundary Street, Shoreditch",1,4.5,55.0,3.0,305,Indian
+London,"Bishopsgate, City Of London",1,4.9,55.0,3.0,706,British
+London,"Beak Street, Soho",1,4.9,35.0,2.0,309,Steak
+London,"Archer Street, Soho",1,4.5,45.0,3.0,571,Italian
+London,"Albemarle Street, Mayfair",1,4.7,80.0,4.0,214,Indian
+Lincoln,Haymarket,1,4.5,25.0,2.0,799,Thai
+Lakeview,Lakeview,1,3.6,10.0,1.0,41,Burger
+Lakes Entrance,Lakes Entrance,1,3.8,7.0,1.0,97,Breakfast
+Kolkata,Southern Avenue,1,4.0,1000.0,3.0,1126,Cafe
+Kolkata,"Silver Spring Arcade, Science City Area",1,4.1,1600.0,3.0,1616,North Indian
+New Delhi,"Lemon Tree Premier, Aerocity",1,3.5,1000.0,3.0,26,North Indian
+New Delhi,Kashmiri Gate,1,3.3,500.0,2.0,132,Fast Food
+Kanpur,"Rave Moti, Kakadeo",1,3.8,1000.0,3.0,97,North Indian
+Kanpur,"Rave 3, Tilak Nagar",1,3.9,1500.0,4.0,86,Chinese
+Kanpur,Parade,1,3.9,0.0,1.0,127,Cafe
+Kanpur,IIT Kanpur,1,3.5,600.0,2.0,43,Cafe
+Kanpur,Hotel Royal Cliff,1,4.0,1500.0,4.0,54,North Indian
+New Delhi,Mansingh Road,1,0.0,300.0,1.0,2,North Indian
+Kolkata,"Quest Mall, Ballygunge",1,4.4,1900.0,3.0,2224,European
+Kolkata,"Mani Square Mall, Kankurgachi",1,3.9,1500.0,3.0,1064,North Indian
+Kolkata,Kidderpore,1,4.6,800.0,2.0,1219,Biryani
+Kolkata,Golpark,1,4.2,800.0,2.0,2584,Seafood
+Kolkata,Elgin,1,4.0,1800.0,3.0,911,Tex-Mex
+Kolkata,Camac Street Area,1,4.4,1400.0,3.0,1484,North Indian
+Kochi,Vyttila,1,3.6,600.0,2.0,361,Kerala
+Kochi,Palarivattom,1,4.2,650.0,2.0,146,Chinese
+London,"D'arblay Street, Soho",1,4.5,40.0,3.0,313,American
+London,Covent Garden,1,4.1,30.0,2.0,316,Indian
+Jakarta,Tebet,1,4.0,100000.0,3.0,331,Seafood
+Jakarta,Tanjung Duren,1,3.4,100000.0,3.0,152,Seafood
+Jakarta,"Taman Impian Jaya Ancol, Ancol",1,4.9,200000.0,3.0,1640,Sunda
+Jakarta,"Plaza Festival, Kuningan",1,4.3,300000.0,3.0,458,Cafe
+Jakarta,Penjaringan,1,4.9,500000.0,3.0,605,Sushi
+Jakarta,"Kota Kasablanka, Tebet",1,4.4,200000.0,3.0,841,Japanese
+Jakarta,Kelapa Gading,1,4.2,250000.0,3.0,259,Western
+Jakarta,"Hotel Shangri-La, Sudirman",1,4.6,800000.0,3.0,873,Asian
+New Delhi,Model Town 1,1,3.8,350.0,1.0,727,Chinese
+Kochi,"Grand Hotel, MG Road",1,4.2,1000.0,3.0,394,North Indian
+Kochi,Fort Kochi,1,4.2,600.0,2.0,659,European
+Kochi,Chittoor Road,1,4.6,1000.0,3.0,289,Seafood
+Kanpur,"Z Square Mall, Mall Road",1,4.0,1400.0,3.0,41,North Indian
+Kanpur,Tilak Nagar,1,3.7,1500.0,4.0,160,Chinese
+Kanpur,"The Landmark Hotel, Mall Road",1,3.9,3000.0,4.0,113,North Indian
+Kanpur,"Status Club, Kanpur Cantonment",1,4.3,1500.0,4.0,155,North Indian
+Jakarta,"Gandaria City Mall, Gandaria",1,3.9,200000.0,3.0,137,Korean
+Jakarta,Fatmawati,1,4.6,165000.0,3.0,1476,Cafe
+Jakarta,Cengkareng,1,4.9,200000.0,3.0,1662,Sunda
+Jaipur,Vidhyadhar Nagar,1,3.7,800.0,2.0,112,Continental
+Jaipur,Tonk Road,1,4.3,1500.0,3.0,1121,North Indian
+Jaipur,Malviya Nagar,1,4.3,800.0,2.0,798,Cafe
+Jaipur,"Hotel Clarks Amer, Malviya Nagar",1,4.9,2000.0,4.0,322,Italian
+Jaipur,"Devraj Niwas, Bani Park",1,4.0,1800.0,3.0,916,Continental
+Jaipur,"Chokhi Dhani Village Resort, Tonk Road",1,4.3,1600.0,3.0,1478,Rajasthani
+Inverloch,Inverloch,1,3.7,7.0,1.0,100,Burger
+New Delhi,"Piccadily Hotel, Janakpuri",1,2.6,2000.0,4.0,67,North Indian
+Kanpur,Arya Nagar,1,3.3,550.0,2.0,148,Chinese
+Johannesburg,Rosebank,1,4.5,955.0,4.0,222,Continental
+Johannesburg,Parktown North,1,4.2,515.0,4.0,212,American
+Johannesburg,Greenside,1,4.3,300.0,4.0,180,Asian
+Jakarta,Thamrin,1,4.3,350000.0,3.0,243,French
+Hyderabad,"12th Square Building, Banjara Hills",1,4.3,1500.0,3.0,3374,Mughlai
+Huskisson,Huskisson,1,4.1,20.0,2.0,40,Breakfast
+Guwahati,Six Mile,1,4.0,500.0,2.0,28,Cafe
+Guwahati,Dispur,1,4.1,500.0,2.0,124,Cafe
+Gurgaon,"Woods Resort, Gurgaon",1,3.2,1300.0,3.0,36,Continental
+New Delhi,Race Course,1,2.9,450.0,1.0,9,Cafe
+Inner City,Marshalltown,1,4.9,700.0,4.0,194,Tapas
+Inner City,City and Suburban,1,4.9,1540.0,4.0,441,European
+Indore,YN Road,1,4.0,800.0,3.0,341,Cafe
+Indore,"Sayaji Hotel, Vijay Nagar",1,4.3,1500.0,4.0,334,North Indian
+Indore,"Radisson Blu Hotel, Vijay Nagar",1,3.8,2000.0,4.0,209,North Indian
+Indore,"Infiniti Hotel, Vijay Nagar",1,4.1,1950.0,4.0,37,Italian
+Indore,HIG-LIG,1,4.1,250.0,1.0,152,North Indian
+Hyderabad,Ohri' Hitech City,1,4.1,1400.0,3.0,571,Hyderabadi
+Hyderabad,Kondapur,1,4.2,1800.0,3.0,1859,Cafe
+Hyderabad,Holiday Inn Express & Suites,1,4.3,1900.0,3.0,860,North Indian
+Gurgaon,"JMD Megapolis Mall, Sohna Road",1,3.4,300.0,1.0,41,Fast Food
+Gurgaon,"IBIS Hotel, Golf Course Road",1,2.7,1000.0,3.0,96,Fast Food
+New Delhi,Shastri Park,1,0.0,500.0,2.0,3,Afghani
+New Delhi,"Sector 15, Dwarka",1,3.1,300.0,1.0,9,Bakery
+Gurgaon,"Ramada Gurgaon Central, Sector 44",1,3.5,1500.0,3.0,194,North Eastern
+Gurgaon,"Plaza Mall, MG Road",1,3.0,2000.0,4.0,21,Korean
+Gurgaon,"Park Inn, Sector 15, Gurgaon",1,3.2,1500.0,3.0,13,Continental
+Gurgaon,"Omaxe Celebration Mall, Sohna Road, Gurgaon",1,2.2,800.0,2.0,93,Italian
+Gurgaon,Sector 5,1,2.8,300.0,1.0,16,Burger
+Gurgaon,Sector 53,1,0.0,350.0,1.0,0,Mithai
+Gurgaon,"The Sapphire Mall, Sohna Road",1,3.3,650.0,2.0,96,North Indian
+Gurgaon,"The Pllazio Hotel, Sector 29",1,3.6,2500.0,4.0,94,North Indian
+Gurgaon,"The Oberoi, Udyog Vihar",1,3.2,3000.0,4.0,17,Finger Food
+Gurgaon,"The Galgotias, Sector 23",1,2.7,1500.0,3.0,19,Chinese
+Gurgaon,"The Claremont, MG Road",1,3.0,2500.0,4.0,4,Mughlai
+Hyderabad,Gachibowli,1,3.8,1500.0,3.0,144,Seafood
+Goa,Calangute,1,3.7,800.0,3.0,1221,Italian
+Goa,Betalbatim,1,4.4,1600.0,4.0,1115,Goan
+Goa,Arambol,1,4.6,800.0,3.0,302,Seafood
+Goa,"Anjuna Beach, Anjuna",1,3.5,1500.0,4.0,1681,Continental
+Ghaziabad,Kaushambi,1,0.0,250.0,1.0,0,Ice Cream
+New Delhi,"T3 Domestic Arrival, Aerocity",1,3.2,400.0,1.0,6,Beverages
+New Delhi,Sheikh Sarai,1,3.1,350.0,1.0,14,Cafe
+Gurgaon,"Cyber Greens, DLF Cyber City",1,2.8,700.0,2.0,191,North Indian
+Gurgaon,"Country Inn & Suites, Sohna Road",1,3.4,1300.0,3.0,19,North Indian
+Gurgaon,"Country Inn & Suites by Carlson, Gurgaon",1,3.8,1500.0,3.0,91,North Indian
+Gurgaon,"Country Inn & Suites By Carlson, Udyog Vihar",1,3.5,2200.0,4.0,32,Chinese
+Gurgaon,"Central Arcade, DLF Phase 2, Gurgaon",1,3.9,500.0,2.0,415,Bakery
+Goa,Vagator,1,4.2,2000.0,4.0,367,Seafood
+Gurgaon,"Fortune Select Global, MG Road",1,2.6,2500.0,4.0,20,North Indian
+Gurgaon,"Lemon Tree Premier, Sector 29",1,3.2,2000.0,4.0,137,North Indian
+Gurgaon,"Jukaso It Suites, Sector 14",1,2.8,1500.0,3.0,21,Asian
+Faridabad,Dayal Bagh,1,0.0,200.0,1.0,3,South Indian
+Faridabad,Badkal Lake,1,0.0,300.0,1.0,0,Cafe
+New Delhi,Tughlakabad Institutional Area,1,3.7,800.0,2.0,281,North Indian
+New Delhi,Trilokpuri,1,0.0,100.0,1.0,1,Street Food
+New Delhi,Tilak Marg,1,0.0,200.0,1.0,0,Fast Food
+Faridabad,Sector 30,1,0.0,300.0,1.0,2,Chinese
+Gainesville,Clarkesville,1,4.1,10.0,1.0,235,BBQ
+Gainesville,Braselton,1,4.4,25.0,2.0,239,American
+Forrest,Forrest,1,3.7,20.0,2.0,29,Cafe
+Flaxton,Flaxton,1,3.5,30.0,3.0,37,Tea
+Fernley,Fernley,1,3.7,10.0,1.0,83,Mexican
+Faridabad,"Vibe by The LaLit Traveller, Mathura Road",1,3.3,1900.0,3.0,56,North Indian
+Faridabad,Sector 49,1,0.0,150.0,1.0,0,Raw Meats
+Goa,Nerul,1,3.7,1500.0,4.0,516,Finger Food
+Goa,Cavelossim,1,4.6,1100.0,4.0,555,Continental
+Goa,"Calangute Beach, Calangute",1,4.3,1300.0,4.0,918,North Indian
+Edinburgh,"Twelve Picardy Place, New Town",1,4.2,55.0,4.0,64,Steak
+Edinburgh,Tollcross,1,4.0,20.0,2.0,76,Indian
+Edinburgh,Fountainbridge,1,3.9,30.0,3.0,63,Cafe
+East Ballina,East Ballina,1,4.1,20.0,2.0,56,Cafe
+Dubai,Umm Hurair,1,4.3,130.0,3.0,544,Goan
+Dubai,Trade Centre Area,1,3.7,250.0,3.0,500,American
+Dubai,Satwa,1,4.4,150.0,3.0,552,Indian
+Dubai,"Nassima Royal Hotel, Trade Centre Area",1,4.9,500.0,4.0,1352,Indian
+Dubai,Mankhool,1,4.4,150.0,3.0,281,Indian
+Dubai,"Mall of the Emirates, Barsha 1",1,4.3,160.0,3.0,661,Asian
+Dubai,"Kite Beach, Umm Suqeim",1,4.3,100.0,3.0,1351,Fast Food
+New Delhi,"West Gate Mall, Rajouri Garden",1,3.5,1500.0,3.0,178,Chinese
+Faridabad,"SRS Mall, Sector 12, Faridabad",1,0.0,150.0,1.0,0,Fast Food
+Faridabad,"Park Plaza, Sector 21, Faridabad",1,3.0,1000.0,3.0,15,Bakery
+Faridabad,K Hotel,1,0.0,1500.0,3.0,3,North Indian
+Faridabad,Indraprastha Colony,1,0.0,100.0,1.0,2,Mithai
+Dubai,Jumeirah 1,1,4.5,140.0,3.0,403,Cafe
+Dubai,Festival City,1,4.5,300.0,4.0,1388,American
+Dubai,Dubai Media City,1,4.8,160.0,3.0,2510,Indian
+Dubai,Deira City Centre Area,1,4.9,160.0,3.0,641,Continental
+Dubai,DIFC,1,4.9,500.0,4.0,322,Indian
+Dubai,"CITY WALK, Al Safa",1,4.5,200.0,3.0,909,International
+Dubai,Barsha 2,1,4.5,150.0,3.0,307,Indian
+Dubai,Al Barari,1,3.9,280.0,3.0,927,Mediterranean
+Doha,"The Westin Doha Hotel & Spa, Fereej Bin Mahmoud",1,4.3,445.0,4.0,73,Thai
+Doha,"The St. Regis, Westbay",1,4.4,550.0,4.0,67,International
+Doha,"The Gate, Dafna",1,3.9,200.0,4.0,197,European
+Doha,Souq Waqif,1,4.7,250.0,4.0,114,Indian
+Doha,Musheireb,1,3.8,80.0,3.0,83,Pakistani
+Doha,"Mall of Qatar, Al Gharafa",1,4.0,250.0,4.0,41,Steak
+Noida,Golf Course,1,0.0,500.0,2.0,0,North Indian
+New Delhi,"Worldmark 3, Aerocity",1,0.0,700.0,2.0,3,Bakery
+Doha,"Ghanem Business Center, Fereej Bin Mahmoud",1,4.0,150.0,4.0,180,Seafood
+Doha,Fereej Bin Mahmoud,1,4.3,50.0,2.0,211,Indian
+Doha,"Caravan Complex, Al Hilal",1,3.6,110.0,3.0,115,Steak
+Doha,"Barwa Towers, Al Sadd",1,4.9,250.0,4.0,182,Chinese
+Doha,Al Nasr,1,3.8,220.0,4.0,155,American
+Doha,Al Muntazah,1,3.8,100.0,3.0,263,North Indian
+Doha,Al Hilal,1,4.2,170.0,4.0,189,Pakistani
+Doha,Al Ghanim,1,4.0,60.0,3.0,322,Kerala
+Doha,"Al Emadi Financial Square, Al Hilal",1,4.6,300.0,4.0,348,Indian
+Doha,Al Doha Al Jadeeda,1,3.4,80.0,3.0,350,Indian
+Doha,Ain Khalid,1,3.4,150.0,4.0,74,Indian
+Dicky Beach,Dicky Beach,1,3.6,7.0,1.0,29,Coffee and Tea
+Des Moines,Urbandale,1,3.8,25.0,2.0,308,American
+Des Moines,Kingman Place Historic District,1,4.3,25.0,2.0,699,American
+Noida,"Radisson Blu, Sector 18, Noida",1,3.5,3200.0,4.0,218,Mediterranean
+Noida,"Park Ascent, Sector 62, Noida",1,0.0,2000.0,4.0,0,North Indian
+Dalton,Chatsworth,1,3.9,10.0,1.0,66,Mexican
+Consort,Consort,1,3.0,25.0,2.0,6,Chinese
+Columbus,Hamilton,1,4.4,40.0,3.0,235,American
+Colombo,"Slave Island, Colombo 02",1,4.1,1000.0,2.0,199,Fast Food
+Colombo,"Rajagiriya, Colombo",1,4.1,2000.0,3.0,58,Continental
+Noida,Sector 127,1,0.0,300.0,1.0,1,Biryani
+Des Moines,Johnston,1,4.0,10.0,1.0,214,Breakfast
+Des Moines,Greater South Side,1,4.1,10.0,1.0,218,Chinese
+Des Moines,Fairground,1,4.1,70.0,4.0,476,American
+Des Moines,Beaverdale,1,4.5,40.0,3.0,674,BBQ
+Dehradun,Race Course,1,3.9,400.0,2.0,39,Cafe
+Dehradun,Paltan Bazaar,1,3.9,600.0,3.0,121,North Indian
+Dehradun,"Pacific Mall, Jakhan",1,3.9,600.0,3.0,101,Burger
+Dehradun,Malsi,1,3.9,700.0,3.0,131,Cafe
+Dehradun,Krishna Nagar,1,4.1,350.0,2.0,64,Bakery
+Doha,"Hotel Intercontinental Doha, Westbay",1,3.7,500.0,4.0,58,International
+Chennai,Kotturpuram,1,4.1,1100.0,3.0,1004,Cafe
+Chennai,Kilpauk,1,4.6,350.0,1.0,1510,Italian
+Chennai,Gopalapuram,1,4.2,450.0,1.0,191,Cafe
+Chennai,"Express Avenue Mall,  Royapettah",1,4.8,1700.0,3.0,1262,Mexican
+Chennai,Ashok Nagar,1,4.2,850.0,2.0,841,North Indian
+Chennai,Adyar,1,4.2,800.0,2.0,1810,European
+Colombo,"Old Dutch Hospital, Fort",1,4.9,4000.0,4.0,203,Seafood
+Colombo,"Fort, Colombo 01",1,4.0,4000.0,4.0,166,American
+Colombo,"Dehiwala, Colombo",1,3.5,1500.0,2.0,80,Malaysian
+Coimbatore,Town Hall,1,4.4,1400.0,3.0,505,North Indian
+Coimbatore,"SMS Hotel, Peelamedu",1,4.3,300.0,1.0,161,Desserts
+Coimbatore,Podanur,1,3.8,450.0,2.0,24,Continental
+Coimbatore,Gandhipuram,1,4.6,800.0,3.0,202,Cafe
+Cochrane,Cochrane,1,3.1,25.0,2.0,6,Asian
+Dalton,Rock Spring,1,4.1,10.0,1.0,144,Italian
+Dalton,LaFayette,1,3.7,10.0,1.0,25,Desserts
+Bras�_lia,"ParkShopping, Guar�� I",1,4.0,150.0,4.0,10,American
+Bras�_lia,Lago Sul,1,3.6,100.0,4.0,5,Peruvian
+Bras�_lia,"Bras�_lia Shopping, Asa Norte",1,4.2,230.0,4.0,17,International
+Noida,Sector 6,1,3.1,150.0,1.0,7,South Indian
+Noida,Sector 57,1,0.0,300.0,1.0,0,Fast Food
+Chatham-Kent,Chatham-Kent,1,3.7,25.0,2.0,176,Japanese
+Chandigarh,Sector 28,1,3.8,700.0,2.0,982,North Indian
+Chandigarh,Chandigarh Industrial Area,1,3.7,850.0,2.0,665,North Indian
+Cedar Rapids/Iowa City,Marion,1,4.7,25.0,2.0,433,Pizza
+Cape Town,"One and Only Hotel, V & A Waterfront",1,4.0,535.0,4.0,110,Japanese
+Clatskanie,Clatskanie,1,4.3,10.0,1.0,96,American
+Chennai,Santhome,1,4.3,850.0,2.0,742,North Indian
+Chennai,Ramapuram,1,4.4,850.0,2.0,645,North Indian
+Chennai,RA Puram,1,4.3,1200.0,3.0,1607,European
+Chennai,Perungudi,1,3.8,900.0,2.0,1317,Biryani
+Chennai,Mylapore,1,4.0,1500.0,3.0,1820,Italian
+Orlando,The Milk District,1,4.9,25.0,2.0,1457,American
+Orlando,Sanford,1,4.8,40.0,3.0,1699,German
+Orlando,Restaurant Row,1,4.4,60.0,4.0,1685,American
+Orlando,Disney World Area,1,4.5,45.0,3.0,1151,Hawaiian
+Orlando,Church Street District,1,4.4,40.0,3.0,981,Spanish
+Ojo Caliente,Ojo Caliente,1,3.6,40.0,3.0,30,American
+Noida,Sector 83,1,3.2,200.0,1.0,15,North Indian
+Cape Town,Newlands,1,4.5,110.0,2.0,328,Desserts
+Cape Town,De Waterkant,1,4.0,200.0,3.0,185,Cafe
+Cape Town,Claremont,1,3.9,250.0,3.0,239,Japanese
+Cape Town,"Cavendish Square, Claremont",1,4.1,300.0,4.0,88,Cafe
+Cape Town,Athlone,1,3.7,294.0,3.0,22,Pizza
+Bras�_lia,Sudoeste,1,3.6,50.0,2.0,9,American
+Bras�_lia,"Shopping Iguatemi, Lago Norte",1,3.3,350.0,4.0,8,Italian
+Bras�_lia,Setor De Clubes Esportivos Sul,1,4.9,230.0,4.0,30,International
+Bras�_lia,"Pont��o Lago Sul, Lago Sul",1,3.2,240.0,4.0,6,Seafood
+Bogor,Bogor Utara,1,4.0,250000.0,3.0,1159,Peranakan
+Bogor,Bogor Timur,1,3.7,70000.0,2.0,783,Cafe
+Birmingham,"The Mailbox, Broad Street",1,4.0,20.0,2.0,93,Mexican
+Birmingham,Sparkhill,1,3.7,45.0,3.0,32,Pakistani
+Birmingham,Smethwick,1,3.8,20.0,2.0,55,Indian
+Birmingham,Small Heath,1,3.1,15.0,1.0,11,Ice Cream
+Birmingham,Jewellery Quarter,1,4.1,80.0,4.0,213,Indian
+Birmingham,Harborne,1,4.2,30.0,2.0,55,British
+Birmingham,Handsworth,1,3.6,30.0,2.0,9,Turkish
+Birmingham,Edgbaston,1,4.0,50.0,3.0,40,Latin American
+Patna,"Hotel Maurya, Lodipur",1,3.7,1600.0,4.0,43,North Indian
+Patna,Anandpuri,1,3.5,500.0,2.0,42,American
+Pasay City,"Sofitel Philippine Plaza Manila, Pasay City",1,4.9,6000.0,4.0,621,European
+Panchkula,Sector 9,1,4.2,2000.0,4.0,843,North Indian
+Palm Cove,Palm Cove,1,4.4,30.0,3.0,381,Mediterranean
+Orlando,Windermere,1,4.9,35.0,3.0,1252,American
+Birmingham,Alum Rock,1,2.8,10.0,1.0,26,Fast Food
+Bhubaneshwar,Unit 4,1,3.5,400.0,1.0,89,Asian
+Bhubaneshwar,"The Crown, Nayapalli",1,4.3,1500.0,3.0,345,Chinese
+Bhubaneshwar,"Mayfair Lagoon, Jayadev Vihar",1,4.1,1400.0,3.0,256,Cafe
+Bhubaneshwar,Gajapati Nagar,1,3.7,850.0,2.0,118,North Indian
+Potrero,Potrero,1,3.3,25.0,2.0,9,American
+Pocatello,Chubbuck,1,3.5,45.0,3.0,83,American
+Pocatello,Blackfoot,1,3.7,10.0,1.0,104,Burger
+Phillip Island,Phillip Island,1,3.7,20.0,2.0,351,Breakfast
+Pensacola,Navarre,1,4.2,25.0,2.0,635,Mexican
+Penola,Penola,1,3.4,20.0,2.0,19,Cafe
+Paynesville,Paynesville,1,2.6,120.0,4.0,16,Modern Australian
+Patna,Patliputra Colony,1,3.5,1200.0,3.0,151,North Indian
+Patna,"Maurya Lok, Fraser Road Area",1,3.6,600.0,2.0,75,North Indian
+Boise,Nampa,1,4.4,40.0,3.0,487,American
+Boise,Meridian,1,4.0,25.0,2.0,369,American
+Puducherry,"Villa Shanti, White Town",1,3.9,1500.0,4.0,535,Continental
+Puducherry,"Hotel De Pondicherry, White Town",1,3.5,1400.0,4.0,328,French
+Puducherry,Heritage Town,1,3.7,250.0,2.0,36,Desserts
+Princeton,Princeton,1,4.0,70.0,4.0,542,Seafood
+Pretoria,West Park,1,4.9,3210.0,4.0,85,French
+Pretoria,"Waterglen Shopping Centre, Garsfontein",1,4.0,250.0,3.0,158,Continental
+Pretoria,"Menlyn Maine, Waterkloof Glen",1,3.9,400.0,4.0,153,Cafe
+Pretoria,"Menlyn Boutique Hotel, Menlyn",1,4.4,600.0,4.0,84,Continental
+Pretoria,Lynnwood,1,4.3,320.0,4.0,43,Indian
+Pretoria,"Greenlyn Village, Menlopark, Near Lynnwood",1,4.4,200.0,3.0,301,Street Food
+Pretoria,"Glenfair Boulevard, Lynnwood  ",1,3.8,300.0,4.0,57,Burger
+Pretoria,Garsfontein,1,4.3,300.0,4.0,116,Mexican
+Birmingham,Digbeth,1,3.8,20.0,2.0,38,British
+Birmingham,Colmore Business District,1,4.5,120.0,4.0,265,Contemporary
+Birmingham,"Brindleyplace, Broad Street",1,4.0,60.0,3.0,133,British
+Birmingham,Brindleyplace,1,3.7,15.0,1.0,13,Cafe
+Bhopal,Kohefiza,1,3.8,500.0,2.0,33,Bakery
+Bhopal,Gulmohar Colony,1,3.8,600.0,2.0,98,Cafe
+Beechworth,Beechworth,1,4.6,20.0,2.0,237,Pizza
+Bangalore,UB City,1,4.4,1500.0,3.0,754,Modern Indian
+Bangalore,Residency Road,1,4.2,1200.0,3.0,334,Continental
+Bangalore,New BEL Road,1,4.6,600.0,2.0,627,Pizza
+Bangalore,Koramangala 7th Block,1,4.5,1500.0,3.0,1288,Continental
+Bangalore,Koramangala 6th Block,1,4.3,400.0,1.0,753,North Indian
+Pune,Viman Nagar,1,4.1,1000.0,3.0,377,Finger Food
+Pune,"Spot 18 Mall, Pimple Saudagar",1,3.6,2100.0,4.0,1566,North Indian
+Pune,Ravet,1,4.2,1500.0,3.0,487,North Indian
+Pune,"R Deccan Mall, JM Road",1,4.5,1700.0,3.0,2847,North Indian
+Pune,"Phoenix Market City, Viman Nagar",1,4.5,1800.0,3.0,1439,Mexican
+Pune,Law College Road,1,4.0,1000.0,3.0,1583,Italian
+Pune,Deccan Gymkhana,1,4.8,1000.0,3.0,2510,European
+Pune,"Balewadi High Street, Balewadi",1,4.5,1500.0,3.0,1099,North Indian
+Rio de Janeiro,Barra da Tijuca,1,4.0,140.0,4.0,7,Seafood
+Rest of Hawaii,Paia,1,4.9,70.0,4.0,1343,Hawaiian
+Rest of Hawaii,Kaimuki,1,4.7,10.0,1.0,707,Unknown
+Rest of Hawaii,Kailua Kona,1,4.7,35.0,3.0,764,American
+Rest of Hawaii,Kahuku,1,4.5,25.0,2.0,691,Seafood
+Randburg,Linden,1,4.3,200.0,3.0,618,Cafe
+Ranchi,"The Royal Retreat, Bariatu",1,3.5,1500.0,3.0,67,North Indian
+Ranchi,"Spring City Mall, Doranda",1,3.5,700.0,2.0,66,Pizza
+Ranchi,"Radisson Blu, Hindpiri",1,3.4,2000.0,4.0,62,North Indian
+Ranchi,Kadru,1,3.6,1000.0,3.0,119,North Indian
+Ranchi,"Hotel Capitol Hill, Hindpiri",1,3.7,1000.0,3.0,116,Continental
+Ranchi,Gandhi Nagar,1,3.3,1000.0,3.0,65,North Indian
+Quezon City,"UP Town Center, Diliman, Quezon City",1,4.8,800.0,3.0,294,Filipino
+Pune,Wakad,1,4.4,1000.0,3.0,208,North Indian
+Bhopal,Sayaji Hotel,1,4.3,1800.0,4.0,128,North Indian
+Bhopal,Peer Gate Area,1,4.1,400.0,2.0,238,North Indian
+Sandton,"Nicolway Shopping Centre, Bryanston",1,4.6,545.0,4.0,892,European
+Sandton,"Nelson Mandela Square, Sandown",1,4.3,400.0,4.0,430,Grill
+Sandton,"Melrose Arch, Melrose ",1,4.1,400.0,4.0,251,Italian
+Sandton,Illovo,1,4.2,250.0,3.0,581,Mexican
+Sandton,"Bryanston Shopping Centre, Bryanston",1,4.4,400.0,4.0,499,Italian
+San Juan City,Little Baguio,1,4.3,700.0,3.0,223,Korean
+San Juan City,Addition Hills,1,4.2,1000.0,3.0,458,Filipino
+Rio de Janeiro,Urca,1,4.3,80.0,3.0,10,Brazilian
+Rio de Janeiro,Tijuca,1,4.6,85.0,3.0,24,Brazilian
+Rio de Janeiro,Santa Teresa,1,4.7,300.0,4.0,44,Brazilian
+Rio de Janeiro,Madureira,1,0.0,70.0,3.0,1,Bar Food
+Rio de Janeiro,"Le Monde, Barra da Tijuca",1,4.0,150.0,4.0,5,Italian
+Rio de Janeiro,Lagoa,1,4.3,90.0,3.0,14,Brazilian
+Rio de Janeiro,G��vea,1,4.9,100.0,4.0,40,Brazilian
+Rio de Janeiro,"Galeria River, Copacabana",1,4.8,60.0,3.0,19,Burger
+Rio de Janeiro,Centro,1,4.8,100.0,4.0,29,Desserts
+Bangalore,JP Nagar,1,4.6,600.0,2.0,781,Pizza
+Bangalore,"BluPetal Hotel, Koramangala",1,4.1,1300.0,3.0,2416,North Indian
+Bandung,Dago,1,4.2,150000.0,3.0,22,Cafe
+Balingup,Balingup,1,3.2,20.0,2.0,21,Modern Australian
+Aurangabad,Shahgunj,1,3.3,600.0,2.0,74,North Indian
+Aurangabad,"Prozone Mall, Chicalthana",1,3.4,650.0,2.0,39,Mughlai
+Aurangabad,Nyay Nagar,1,3.2,400.0,2.0,8,Cafe
+Aurangabad,Mondha,1,3.5,300.0,1.0,21,Juices
+Aurangabad,"Hotel Green Olive, Nirala Bazar",1,3.6,1000.0,3.0,73,Continental
+Aurangabad,Chicalthana,1,3.3,850.0,3.0,65,Italian
+Aurangabad,Akashwani,1,3.6,800.0,3.0,240,North Indian
+Augusta,Grovetown,1,4.2,10.0,1.0,300,Mexican
+Santa Rosa,"Solenad 3, Don Jose, Santa Rosa",1,4.0,850.0,3.0,72,Italian
+Santa Rosa,"Nuvali, Don Jose, Santa Rosa",1,3.6,800.0,3.0,29,Cafe
+Sandton,"Waterfall Corner Mall, Midrand",1,3.8,360.0,4.0,390,Italian
+Sandton,"Post Office Center, Illovo",1,4.4,450.0,4.0,743,Mediterranean
+Singapore,"Haji Lane, Rochor",1,4.2,20.0,2.0,29,Bakery
+Singapore,"Duxton Hill, Outram",1,3.9,315.0,4.0,33,French
+Singapore,"City Hall, Downtown Core",1,3.8,430.0,4.0,35,French
+Singapore,"Chinatown, Outram",1,3.1,80.0,4.0,34,American
+Singapore,"Cantonment Road, Outram",1,3.8,500.0,4.0,33,French
+Singapore,"Bayfront Subzone, Downtown Core",1,4.0,270.0,4.0,33,American
+Singapore,"Bayfront Avenue, Downtown Core",1,3.4,300.0,4.0,34,Chinese
+Sharjah,"Sahara Centre, Al Nahda",1,4.1,250.0,4.0,197,American
+Sharjah,Muwailih Commercial,1,4.8,60.0,3.0,459,Indian
+Sharjah,"Majaz Waterfront, Al Majaz 3",1,3.9,250.0,4.0,357,American
+Sharjah,Halwan Suburb,1,3.8,130.0,4.0,227,Chinese
+Sharjah,"Al Qasba, Al Khan",1,4.2,160.0,4.0,265,African
+Sharjah,Al Nud,1,4.2,60.0,3.0,444,Arabian
+Sharjah,Al Khan,1,4.3,65.0,3.0,316,Indian
+Secunderabad,Sainikpuri,1,4.6,800.0,2.0,1408,Cafe
+Secunderabad,Karkhana,1,4.4,850.0,2.0,494,North Indian
+Auckland,Penrose,1,4.5,55.0,3.0,166,Asian
+Auckland,Parnell,1,4.0,50.0,3.0,31,Cafe
+Auckland,Newmarket,1,3.5,70.0,4.0,86,Asian Fusion
+Auckland,Mt Albert,1,4.4,50.0,3.0,223,Taiwanese
+Auckland,Mission Bay,1,2.3,100.0,4.0,402,European
+Auckland,Lorne Street,1,4.2,90.0,4.0,61,Asian Fusion
+Auckland,Henderson,1,4.5,45.0,3.0,213,Cafe
+Auckland,Fort Street,1,4.9,25.0,1.0,281,Desserts
+Singapore,"Victoria, Rochor",1,3.2,75.0,4.0,33,Cafe
+Singapore,"Telok Ayer Street, Outram",1,3.9,40.0,3.0,35,Finger Food
+Singapore,"Sungai Pinang, Rochor",1,3.8,50.0,3.0,28,American
+Singapore,"Robertson Quay, Singapore River",1,3.2,95.0,4.0,30,American
+Singapore,"North Bridge Road, Rochor",1,3.2,60.0,4.0,32,Western
+Singapore,"Neil Road, Outram",1,3.1,60.0,4.0,33,Singaporean
+Singapore,"Kay Siang Road, Tanglin",1,3.2,50.0,3.0,29,Italian
+Singapore,"Hillcrest, Bukit Timah",1,4.1,100.0,4.0,35,Italian
+S��o Paulo,Vila S��nia,1,4.1,120.0,4.0,11,Lebanese
+S��o Paulo,Vila Mariana,1,4.6,70.0,3.0,58,Brazilian
+S��o Paulo,Vila Maria,1,4.4,100.0,4.0,22,Brazilian
+S��o Paulo,"Shopping Morumbi, Santo Amaro",1,0.0,50.0,2.0,2,Brazilian
+S��o Paulo,"Shopping Metr�� Santa Cruz, Vila Mariana",1,0.0,65.0,3.0,2,Brazilian
+S��o Paulo,Pinheiros,1,4.3,120.0,4.0,68,Gourmet Fast Food
+S��o Paulo,Moema,1,3.9,230.0,4.0,12,Sushi
+S��o Paulo,"Hotel Unique, Jardim Paulista",1,4.8,300.0,4.0,59,Beverages
+Surat,Nanpura,1,3.9,550.0,2.0,153,Gujarati
+Surat,"International Business Center, Piplod",1,4.2,1400.0,3.0,319,Italian
+Surat,"Golden Square, City Light",1,3.7,800.0,3.0,209,Chinese
+Sioux City,South Sioux City,1,3.5,70.0,4.0,58,American
+Sioux City,Le Mars,1,3.7,40.0,3.0,100,Burger
+Auckland,Wynyard Quarter,1,4.6,120.0,4.0,413,Italian
+Auckland,"The Langham Hotel, Auckland CBD",1,4.7,190.0,4.0,412,European
+Auckland,"Sky City Metro, Auckland CBD",1,4.0,60.0,3.0,414,Malaysian
+Armidale,Armidale,1,3.5,20.0,2.0,25,Bar Food
+Ankara,��mitk�_y,1,4.2,70.0,3.0,152,Kebab
+Ankara,�ukurambar,1,3.4,50.0,2.0,115,Patisserie
+Ankara,�ayyolu,1,4.3,35.0,2.0,126,Cafe
+Ankara,Y۱ld۱zevler,1,4.7,40.0,2.0,104,Pizza
+Ankara,Maltepe,1,4.4,70.0,3.0,131,Kebab
+Ankara,Macunk�_y,1,4.3,50.0,2.0,103,Turkish Pizza
+Ankara,"Kentpark AVM, ��niversiteler, �ankaya",1,4.2,70.0,3.0,79,Cafe
+Ankara,Kavakl۱dere,1,4.3,60.0,3.0,106,Kebab
+Ankara,Emek,1,4.4,60.0,3.0,296,Kebab
+Ankara,Dikmen,1,4.5,100.0,3.0,231,Kebab
+Tampa Bay,Indian Rocks/Indian Shores,1,4.2,40.0,3.0,1363,American
+Tampa Bay,Clearwater,1,4.6,25.0,2.0,1321,BBQ
+Taguig City,Bonifacio Global City,1,4.4,1500.0,4.0,392,Cafe
+Taguig City,"BGC Stopover Pavillion, Bonifacio Global City",1,4.5,600.0,2.0,118,Cafe
+Tagaytay City,Tagaytay City,1,4.5,1200.0,3.0,211,Filipino
+Ahmedabad,Thaltej,1,4.1,1200.0,3.0,1041,Continental
+Vadodara,Panchvati,1,3.5,1000.0,3.0,82,North Indian
+Vadodara,"M Cube Mall, Vadiwadi",1,3.8,800.0,3.0,149,Continental
+Vadodara,"Hotel Express Towers, Alkapuri",1,4.0,600.0,2.0,191,Gujarati
+Vadodara,Diwalipura,1,3.8,800.0,3.0,107,Thai
+Trentham East,Trentham East,1,4.1,20.0,2.0,87,Australian
+Tanunda,Tanunda,1,4.4,30.0,3.0,339,Modern Australian
+Tangerang,Pondok Aren,1,4.9,200000.0,3.0,2212,Sunda
+Tangerang,"Alam Sutera Town Center, Serpong Utara",1,3.7,300000.0,3.0,155,Indonesian
+Tampa Bay,Ybor City,1,4.4,40.0,3.0,1746,Cuban
+Tampa Bay,Palma Ceia,1,4.7,40.0,3.0,3074,Desserts
+Tampa Bay,Northeast St Petersburg,1,4.5,40.0,3.0,1203,Breakfast
+Tampa Bay,New Tampa,1,4.9,40.0,3.0,1413,European
+Tampa Bay,Madeira Beach/Redington Beach,1,4.5,40.0,3.0,844,Sandwich
+Tampa Bay,Kenwood,1,4.9,10.0,1.0,1424,Italian
+Auckland,Balmoral,1,4.3,40.0,2.0,133,Thai
+Abu Dhabi,"Mushrif Mall, Al Mushrif",1,4.0,250.0,4.0,205,American
+Vizag,Waltair Uplands,1,4.4,1400.0,3.0,316,Italian
+Vizag,"The Park, Lawsons Bay",1,3.8,1500.0,4.0,74,American
+Vizag,Sagar Nagar,1,3.6,600.0,2.0,193,Continental
+Vizag,Rushikonda,1,4.0,450.0,2.0,169,Biryani
+Vizag,Maddilapalem,1,3.5,600.0,2.0,124,Andhra
+Vizag,MVP Colony,1,4.1,600.0,2.0,75,South Indian
+Vizag,Jagadamba Junction,1,3.7,300.0,1.0,240,North Indian
+Vizag,"Hotel Novotel, Maharani Peta",1,4.1,1700.0,4.0,125,Continental
+Vizag,"Hotel GreenPark, Vizag",1,4.4,1300.0,3.0,73,Chinese
+Ahmedabad,Prahlad Nagar,1,4.5,950.0,3.0,1138,North Indian
+Ahmedabad,Ghatlodia,1,4.3,900.0,3.0,325,North Indian
+Ahmedabad,"Courtyard By Marriott, Satellite",1,3.6,1400.0,3.0,375,North Indian
+Ahmedabad,C G Road,1,3.8,1000.0,3.0,63,North Indian
+Ahmedabad,Ashram Road,1,3.7,1800.0,4.0,1315,Continental
+Ahmedabad,Ambavadi,1,4.2,900.0,3.0,1582,Chinese
+New Delhi,"Andaz Delhi, Aerocity",1,3.0,1500.0,3.0,4,North Indian
+��stanbul,Ko��uyolu,1,4.2,105.0,3.0,1034,World Cuisine
+��stanbul,Kad۱k�_y Merkez,1,3.7,80.0,3.0,506,Restaurant Cafe
+��stanbul,Emirg��n,1,4.2,75.0,3.0,877,Restaurant Cafe
+��stanbul,Caddebostan,1,4.9,130.0,4.0,522,Bar Food
+��stanbul,Be��ikta�� Merkez,1,4.2,80.0,3.0,874,Restaurant Cafe
+��stanbul,Bebek,1,4.9,30.0,2.0,1042,Cafe
+��stanbul,Asmal۱mescit,1,4.7,50.0,2.0,1311,Desserts
+Yorkton,Yorkton,1,3.3,25.0,2.0,26,Asian
+Winchester Bay,Winchester Bay,1,3.2,25.0,2.0,16,Burger
+Wellington City,Mt Victoria,1,4.1,60.0,3.0,114,American
+Wellington City,Lyall Bay,1,4.3,50.0,3.0,127,Cafe
+Weirton,Weirton,1,3.9,25.0,2.0,156,Burger
+Abu Dhabi,"Yas Mall, Yas Island",1,4.6,200.0,4.0,586,American
+Abu Dhabi,"Venetian Village, Al Maqtaa",1,4.9,330.0,4.0,216,Indian
+Abu Dhabi,Mussafah Sanaiya,1,4.0,50.0,2.0,277,Pakistani

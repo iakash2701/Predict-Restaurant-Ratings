@@ -1,0 +1,11 @@
+Restaurant Name,City,Locality,Cuisines,Price range,Aggregate rating,Votes,Has Online delivery,Has Table booking,Cuisine Match,City Match,Price Match,Recommendation Score
+Dilli BC,New Delhi,Malviya Nagar,"North Indian, Mughlai",2,4.4,84,Yes,No,1.0,1.0,1.0,0.9535641377407066
+Shikhara,New Delhi,Greater Kailash (GK) 1,"North Indian, Mughlai",2,4.2,237,Yes,No,1.0,1.0,1.0,0.953075456257634
+London Street Kitchen,New Delhi,Rajinder Nagar,"North Indian, Mughlai, Chinese",2,4.2,163,Yes,Yes,1.0,1.0,1.0,0.9509678427836619
+The Last Mughal (TLM),New Delhi,Shahpur Jat,"North Indian, Mughlai",2,4.4,52,Yes,No,1.0,1.0,1.0,0.9508908306373781
+Dilli BC,New Delhi,Greater Kailash (GK) 2,"North Indian, Mughlai",2,4.1,267,Yes,No,1.0,1.0,1.0,0.9505894337957861
+Kebab Gali,New Delhi,"Vasant Square Mall, Vasant Kunj","North Indian, Mughlai, Biryani",2,3.9,380,Yes,No,1.0,1.0,1.0,0.9462647186760362
+Indian Saffron Co.,New Delhi,Vasant Kunj,"North Indian, Mughlai",2,4.2,62,Yes,No,1.0,1.0,1.0,0.9455532411849927
+Mughlai Junction,New Delhi,Connaught Place,"North Indian, Mughlai",2,3.9,310,Yes,No,1.0,1.0,1.0,0.9451158081537137
+Secular House Canteen,New Delhi,JNU,"North Indian, Mughlai, Chinese",2,3.8,414,Yes,No,1.0,1.0,1.0,0.9435905912430682
+Bhukkhar,New Delhi,Malviya Nagar,"North Indian, Chinese, Mughlai",2,3.9,100,Yes,No,1.0,1.0,1.0,0.9387507499658676

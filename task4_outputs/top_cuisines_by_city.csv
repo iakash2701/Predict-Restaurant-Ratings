@@ -1,0 +1,323 @@
+City,Primary Cuisine,Restaurant_Count
+Abu Dhabi,Indian,6
+Abu Dhabi,American,4
+Abu Dhabi,Italian,2
+Agra,North Indian,12
+Agra,Cafe,2
+Agra,Rajasthani,2
+Ahmedabad,North Indian,7
+Ahmedabad,Cafe,4
+Ahmedabad,Continental,3
+Albany,American,4
+Albany,Unknown,3
+Albany,Chinese,2
+Allahabad,North Indian,10
+Allahabad,Fast Food,2
+Allahabad,South Indian,2
+Amritsar,North Indian,15
+Amritsar,Fast Food,2
+Amritsar,Beverages,1
+Ankara,Kebab,10
+Ankara,Cafe,4
+Ankara,World Cuisine,2
+Armidale,Bar Food,1
+Athens,American,5
+Athens,Breakfast,2
+Athens,International,2
+Auckland,Cafe,4
+Auckland,Asian Fusion,2
+Auckland,Desserts,2
+Augusta,American,3
+Augusta,Mexican,3
+Augusta,Desserts,2
+Aurangabad,North Indian,9
+Aurangabad,Italian,2
+Aurangabad,Mughlai,2
+Balingup,Modern Australian,1
+Bandung,Cafe,1
+Bangalore,Continental,4
+Bangalore,North Indian,3
+Bangalore,Pizza,3
+Beechworth,Pizza,1
+Bhopal,North Indian,6
+Bhopal,Fast Food,5
+Bhopal,Cafe,3
+Bhubaneshwar,Cafe,6
+Bhubaneshwar,Chinese,5
+Bhubaneshwar,North Indian,5
+Birmingham,British,3
+Birmingham,Indian,3
+Birmingham,Italian,2
+Bogor,Cafe,1
+Bogor,Peranakan,1
+Boise,American,8
+Boise,Breakfast,2
+Boise,Italian,2
+Bras�_lia,American,2
+Bras�_lia,Brazilian,2
+Bras�_lia,International,2
+Cape Town,Cafe,7
+Cape Town,Burger,3
+Cape Town,Seafood,3
+Cedar Rapids/Iowa City,American,7
+Cedar Rapids/Iowa City,Chinese,2
+Cedar Rapids/Iowa City,Indian,2
+Chandigarh,North Indian,5
+Chandigarh,American,2
+Chandigarh,Burger,2
+Chatham-Kent,Japanese,1
+Chennai,North Indian,9
+Chennai,Cafe,2
+Chennai,Continental,2
+Clatskanie,American,1
+Cochrane,Asian,1
+Coimbatore,North Indian,5
+Coimbatore,Cafe,3
+Coimbatore,South Indian,3
+Colombo,American,3
+Colombo,Cafe,3
+Colombo,Continental,2
+Columbus,American,5
+Columbus,Japanese,3
+Columbus,Asian,2
+Consort,Chinese,1
+Dalton,American,6
+Dalton,BBQ,3
+Dalton,Mexican,3
+Davenport,American,8
+Davenport,Mexican,3
+Davenport,Asian,1
+Dehradun,North Indian,7
+Dehradun,Cafe,6
+Dehradun,Chinese,2
+Des Moines,American,5
+Des Moines,Asian,3
+Des Moines,BBQ,2
+Dicky Beach,Coffee and Tea,1
+Doha,Indian,6
+Doha,International,2
+Doha,Pakistani,2
+Dubai,Indian,8
+Dubai,American,3
+Dubai,Cafe,2
+Dubuque,American,9
+Dubuque,Mexican,3
+Dubuque,Breakfast,2
+East Ballina,Cafe,1
+Edinburgh,Cafe,3
+Edinburgh,Indian,3
+Edinburgh,American,2
+Faridabad,North Indian,102
+Faridabad,Fast Food,25
+Faridabad,Bakery,24
+Fernley,Mexican,1
+Flaxton,Tea,1
+Forrest,Cafe,1
+Gainesville,American,5
+Gainesville,BBQ,4
+Gainesville,German,2
+Ghaziabad,North Indian,9
+Ghaziabad,Cafe,3
+Ghaziabad,Fast Food,3
+Goa,Goan,4
+Goa,North Indian,4
+Goa,Continental,3
+Gurgaon,North Indian,367
+Gurgaon,Bakery,95
+Gurgaon,Chinese,93
+Guwahati,Cafe,7
+Guwahati,Chinese,5
+Guwahati,Continental,5
+Hepburn Springs,Cafe,1
+Hepburn Springs,Italian,1
+Huskisson,Breakfast,1
+Hyderabad,North Indian,5
+Hyderabad,European,2
+Hyderabad,Mexican,2
+Indore,North Indian,9
+Indore,Cafe,7
+Indore,Bakery,1
+Inner City,European,1
+Inner City,Tapas,1
+Inverloch,Burger,1
+Jaipur,Cafe,6
+Jaipur,Continental,4
+Jaipur,North Indian,4
+Jakarta,Cafe,2
+Jakarta,Japanese,2
+Jakarta,Seafood,2
+Johannesburg,American,2
+Johannesburg,Asian,1
+Johannesburg,Burger,1
+Kanpur,North Indian,8
+Kanpur,Chinese,4
+Kanpur,Bakery,2
+Kochi,Kerala,6
+Kochi,Cafe,4
+Kochi,Chinese,3
+Kolkata,North Indian,6
+Kolkata,Continental,4
+Kolkata,Chinese,2
+Lakes Entrance,Breakfast,1
+Lakeview,Burger,1
+Lincoln,Thai,1
+London,Indian,5
+London,American,3
+London,British,2
+Lorn,Breakfast,1
+Lucknow,Cafe,8
+Lucknow,North Indian,6
+Lucknow,Mughlai,2
+Ludhiana,North Indian,9
+Ludhiana,Cafe,3
+Ludhiana,Italian,2
+Macedon,Cafe,1
+Macon,American,3
+Macon,Japanese,3
+Macon,Pizza,2
+Makati City,French,1
+Makati City,Japanese,1
+Manchester,Indian,4
+Manchester,British,3
+Manchester,American,2
+Mandaluyong City,Japanese,2
+Mandaluyong City,Chinese,1
+Mandaluyong City,Seafood,1
+Mangalore,North Indian,4
+Mangalore,Chinese,3
+Mangalore,Seafood,3
+Mayfield,Asian,1
+Mc Millan,Breakfast,1
+Middleton Beach,Bar Food,1
+Miller,Unknown,1
+Mohali,Continental,1
+Monroe,Italian,1
+Montville,Coffee and Tea,1
+Mumbai,Cafe,5
+Mumbai,North Indian,4
+Mumbai,Pizza,2
+Mysore,North Indian,9
+Mysore,Continental,3
+Mysore,Italian,2
+Nagpur,Cafe,7
+Nagpur,North Indian,5
+Nagpur,Chinese,2
+Nashik,North Indian,10
+Nashik,Cafe,3
+Nashik,Maharashtrian,2
+New Delhi,North Indian,1848
+New Delhi,Chinese,569
+New Delhi,Fast Food,446
+Noida,North Indian,433
+Noida,Chinese,98
+Noida,Fast Food,98
+Ojo Caliente,American,1
+Orlando,American,5
+Orlando,Asian,2
+Orlando,Brazilian,1
+Palm Cove,Mediterranean,1
+Panchkula,North Indian,1
+Pasay City,Asian,1
+Pasay City,European,1
+Pasay City,Seafood,1
+Pasig City,Filipino,2
+Pasig City,American,1
+Patna,North Indian,12
+Patna,Chinese,2
+Patna,Fast Food,2
+Paynesville,Modern Australian,1
+Penola,Cafe,1
+Pensacola,Burger,3
+Pensacola,Italian,3
+Pensacola,Caribbean,2
+Phillip Island,Breakfast,1
+Pocatello,American,5
+Pocatello,Asian,2
+Pocatello,Burger,2
+Potrero,American,1
+Pretoria,Cafe,4
+Pretoria,Burger,2
+Pretoria,Continental,2
+Princeton,Seafood,1
+Puducherry,Cafe,4
+Puducherry,Desserts,3
+Puducherry,North Indian,3
+Pune,North Indian,7
+Pune,Continental,3
+Pune,European,2
+Quezon City,Filipino,1
+Ranchi,North Indian,10
+Ranchi,Cafe,2
+Ranchi,Fast Food,2
+Randburg,Cafe,1
+Rest of Hawaii,American,5
+Rest of Hawaii,Hawaiian,4
+Rest of Hawaii,Asian,3
+Rio de Janeiro,Brazilian,10
+Rio de Janeiro,Bakery,1
+Rio de Janeiro,Bar Food,1
+San Juan City,Filipino,1
+San Juan City,Korean,1
+Sandton,Italian,3
+Sandton,Contemporary,2
+Sandton,Mexican,2
+Santa Rosa,Cafe,1
+Santa Rosa,Italian,1
+Savannah,American,8
+Savannah,Breakfast,3
+Savannah,Burger,1
+Secunderabad,Cafe,1
+Secunderabad,North Indian,1
+Sharjah,Indian,4
+Sharjah,Fast Food,3
+Sharjah,Pakistani,3
+Singapore,American,5
+Singapore,French,3
+Singapore,Cafe,2
+Sioux City,American,6
+Sioux City,Asian,3
+Sioux City,Burger,2
+Surat,Chinese,4
+Surat,Italian,4
+Surat,North Indian,3
+S��o Paulo,Brazilian,8
+S��o Paulo,French,2
+S��o Paulo,Italian,2
+Tagaytay City,Filipino,1
+Taguig City,Cafe,2
+Taguig City,American,1
+Taguig City,Seafood,1
+Tampa Bay,American,4
+Tampa Bay,Breakfast,3
+Tampa Bay,International,2
+Tangerang,Indonesian,1
+Tangerang,Sunda,1
+Tanunda,Modern Australian,1
+Trentham East,Australian,1
+Vadodara,North Indian,6
+Vadodara,Cafe,4
+Vadodara,Italian,2
+Valdosta,Mexican,4
+Valdosta,American,2
+Valdosta,Burger,2
+Varanasi,North Indian,6
+Varanasi,Chinese,4
+Varanasi,Cafe,3
+Vernonia,Coffee and Tea,1
+Victor Harbor,Coffee and Tea,1
+Vineland Station,Italian,1
+Vizag,Andhra,2
+Vizag,Cafe,2
+Vizag,Continental,2
+Waterloo,American,5
+Waterloo,Chinese,2
+Waterloo,Japanese,2
+Weirton,Burger,1
+Wellington City,Cafe,6
+Wellington City,American,2
+Wellington City,European,2
+Winchester Bay,Burger,1
+Yorkton,Asian,1
+��stanbul,Restaurant Cafe,4
+��stanbul,Cafe,3
+��stanbul,Desserts,2

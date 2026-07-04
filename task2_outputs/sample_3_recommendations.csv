@@ -1,0 +1,11 @@
+Restaurant Name,City,Locality,Cuisines,Price range,Aggregate rating,Votes,Has Online delivery,Has Table booking,Cuisine Match,City Match,Price Match,Recommendation Score
+Sibang Bakery,Gurgaon,"DLF South Point Mall, Golf Course Road","Bakery, Desserts, Beverages",2,4.1,227,Yes,No,1.0,1.0,1.0,0.9496746281932982
+Delifrance - The France Cafe Bakery,Gurgaon,"Cyber Hub, DLF Cyber City","Cafe, Bakery, Desserts",2,4.0,199,Yes,Yes,1.0,1.0,1.0,0.945775181945166
+bu��no,Gurgaon,Sector 30,"Healthy Food, Cafe, Desserts, Italian, Bakery",2,3.8,99,Yes,No,1.0,1.0,1.0,0.9355365415548113
+A Piece of Paris,Gurgaon,"Unitech Infospace, Sector 21, Gurgaon","Desserts, Bakery",2,3.9,43,Yes,No,1.0,1.0,1.0,0.9340481152770398
+Bakers Oven,Gurgaon,Sector 31,"Bakery, Desserts",2,3.6,183,Yes,No,1.0,1.0,1.0,0.9326717066527878
+Doughlicious,Gurgaon,MG Road,"Bakery, Desserts, Fast Food",2,3.6,69,Yes,No,1.0,1.0,1.0,0.9272021582383978
+Bakers Oven,Gurgaon,"Vyapar Kendra, Sushant Lok","Bakery, Desserts",2,3.6,69,Yes,No,1.0,1.0,1.0,0.9272021582383978
+Cafe Maple Street,Gurgaon,Sohna Road,"Cafe, Bakery, Desserts",2,3.5,84,Yes,No,1.0,1.0,1.0,0.9251430851091276
+bu��no,Gurgaon,"MGF Metropolis Mall, MG Road","Cafe, American, Desserts, Italian, Bakery",2,3.7,18,Yes,No,1.0,1.0,1.0,0.9229797758137465
+Beyond Breads,Gurgaon,DLF Phase 1,"Bakery, Desserts",1,3.8,326,Yes,No,1.0,1.0,0.6666666666666667,0.8896102549446465
